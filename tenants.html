@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our tenants | NZ Rural Land Co (NZL)</title>
+<meta name="description" content="Meet the operators who lease land from NZ Rural Land Co (NZL): dairy farmers in Southland, Canterbury and Otago, foresters in Manawatū-Whanganui and orchardists in Hawke's Bay and Central Otago.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="assets/css/nzl.css?v=30w">
+<style>
+  /* Tenants. Copy draft 26 Nov (copy/NZL Tenants Copy DRAFT.md). Built straight from the copy, no wireframe (Charis, 28 Nov).
+     All nine tenants on one page, newest first (Charis, 30 Nov). Grey boxes are tenant photos to come; the signup photo is a placeholder. */
+  .flag { color: var(--smoke); font-size: var(--body-sm); font-weight: 400; }
+
+  /* 1. White headline: same as Our People, Contact and How to invest (Charis, 30 Nov) */
+  .tn-hero { row-gap: 0; }
+  .tn-hero .copy { grid-column: 1 / -1; }
+  .tn-hero h1 { font-size: var(--display); line-height: var(--lh-display); font-weight: 700; letter-spacing: -0.02em; }
+  .tn-hero .lede { margin-top: 30px; max-width: 640px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--bottle-dark); }
+
+  /* 2. How our leases work: Sustainability "Why" layout, heading left, copy right */
+  .tn-leases { display: flex; align-items: flex-start; gap: 160px; margin: var(--block-inset) 0 0; /* full width (Charis, 30 Nov) */ padding: var(--space-lg) var(--grid-margin); background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/tenants/tenants-leases-crop-rows.jpg") center / cover no-repeat, var(--clover); } /* photo block, taller than the old Grass Light block, copy over the image (Charis, 30 Nov) */
+  .tn-leases h2 { flex: 0 0 auto; white-space: nowrap; font-size: var(--h1); line-height: var(--lh-h1); font-weight: 700; letter-spacing: 0; }
+  .tn-leases h2 .dark, .tn-leases h2 .bright { color: var(--white); } /* all copy on a photo is white */
+  .tn-leases .copy { flex: 1; max-width: 560px; padding-top: 20px; }
+  .tn-leases p { font-size: var(--body); line-height: var(--lh-body); color: var(--white); }
+  .tn-leases p + p { margin-top: 20px; }
+  .tn-leases .btn { margin-top: 30px; background: var(--white); color: var(--bottle); } /* white button on the photo */
+  .tn-leases .btn:hover { background: var(--tint-mint); }
+
+  /* 3. Tenant list: one Tint Mint block per tenant, newest first (option B, Charis, 30 Nov). Built by _tools/build_tenants.py */
+  .tn-list { margin: var(--space-lg) 0 0; }
+  .tn-list > h2 { margin: 0 var(--grid-margin); }
+  .lh-head { font-size: var(--h3); line-height: var(--lh-h3); font-weight: 700; letter-spacing: 0; color: var(--bottle); }
+  .lh-head--h1 { font-size: var(--h1); line-height: var(--lh-h1); }
+  .tn-list > h2 + .tb { margin-top: var(--space-md); }
+  .tb { display: grid; grid-template-columns: 1fr 1fr; gap: var(--grid-gutter); align-items: start; margin: 40px var(--block-inset) 0; padding: var(--content-pad); background: var(--tint-mint); } /* even padding all round */
+  .tb--flip .tb-gal { order: 2; } /* photos swap sides each tenant */
+  .tb-gal { align-self: start; display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; height: 560px; } /* photos end on the last accordion line and don't stretch when one opens (Charis, 30 Nov). The script below sets the height to the closed copy; in Squarespace, a fixed image height */
+  .tb-gal > div { display: flex; align-items: flex-end; padding: 14px; background: var(--ash); color: var(--smoke); font-size: var(--body-sm); line-height: var(--lh-body-sm); }
+  .tb-gal > div:first-child { grid-row: 1 / 3; }
+  .tb-gal > div:has(img) { padding: 0; overflow: hidden; }
+  .tb-gal img { width: 100%; height: 100%; object-fit: cover; display: block; } /* Fortuna and Nateva: stand-in photos from their own websites, to be replaced with photos the tenants supply */
+  .tb-name { display: flex; align-items: center; justify-content: space-between; gap: 20px; } /* sector icon right-aligned on the name line */
+  .tb-name h3 { font-size: var(--h3); line-height: var(--lh-h3); font-weight: 700; letter-spacing: 0; color: var(--grass); }
+  .tb-name img { flex: 0 0 auto; width: 48px; height: 48px; object-fit: contain; }
+  .tb-meta { font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
+  .tb-line { margin-top: 20px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--bottle-dark); }
+  .tb-figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gutter); row-gap: 40px; margin-top: 30px; }
+  .tb-figs .num { font-size: var(--h2); line-height: var(--lh-h2); font-weight: 700; color: var(--grass); } /* homepage stats, left-aligned */
+  .tb-figs .lbl { font-size: var(--h6); line-height: var(--lh-h6); font-weight: 700; color: var(--bottle); }
+  .tb .accordion { margin-top: 40px; }
+  .tb .answer p { font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .tb .answer p + p { margin-top: 12px; }
+  .tb .answer h3 { margin-top: 20px; font-size: var(--body); line-height: var(--lh-body); font-weight: 700; color: var(--bottle); }
+  .tb .answer h3:first-child { margin-top: 0; }
+  .tb .answer h3 + p { margin-top: 2px; }
+  .tb-props { list-style: none; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--grass-light); }
+  .tb-props li { display: grid; grid-template-columns: 1fr 1fr 90px; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--grass-light); font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .tb-props b { color: var(--bottle); }
+  .tb-props li span:last-child { text-align: right; }
+  .tb-link { margin-top: 20px; }
+  .tb-link a { font-weight: 700; color: var(--clover); }
+  .x { color: var(--smoke); }
+
+  /* 4. Signup band: same as the other pages */
+  .op-signup { margin: var(--space-lg) 0 0; min-height: 470px; display: flex; align-items: center; background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/tenants/signup-tenants-pasture.jpg") center / cover no-repeat, var(--bottle); color: var(--white); }
+  body:has(.op-signup) .site-footer { margin-top: 0; }
+  .op-signup .inner { width: 100%; padding: 60px var(--grid-margin); }
+  .op-signup h3 { font-size: var(--h3); line-height: var(--lh-h3); font-weight: 700; letter-spacing: 0; color: var(--white); }
+  .op-signup p { margin: 20px 0 0; max-width: 620px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--white); }
+  .op-signup form { margin-top: 60px; display: flex; max-width: 430px; }
+  .op-signup input { flex: 1; min-width: 0; height: 40px; padding: 0 20px; border: 1px solid var(--white); border-right: 0; background: transparent; color: var(--white); font: 400 var(--body) var(--font); }
+  .op-signup input::placeholder { color: var(--white); opacity: .85; }
+  .op-signup button { height: 40px; padding: 0 40px; border: 1px solid var(--white); background: var(--white); color: var(--bottle); font: 700 var(--body-sm) var(--font); cursor: pointer; }
+  .op-signup button:hover { background: var(--tint-mint); }
+</style>
+<link rel="stylesheet" href="https://use.typekit.net/wgn1jio.css">
+</head>
+<body data-root="">
+<main class="page">
+
+  <!-- 1. Hero -->
+  <section class="tn-hero grid-7 pad-md">
+    <div class="copy">
+      <h1 class="two-tone"><span class="bright">Our tenants</span><span class="dark">The people on our land</span></h1>
+      <p class="lede">Experienced operators lease our land and run it day to day, from dairy farmers in Southland to foresters in Manawatū-Whanganui and orchardists in Hawke’s&nbsp;Bay.</p>
+    </div>
+  </section>
+
+  <!-- 2. How our leases work -->
+  <section class="tn-leases">
+    <h2 class="two-tone"><span class="dark">We own the land.</span><span class="bright">They work it.</span></h2>
+    <div class="copy">
+      <p>NZ Rural Land Co (NZL) owns dairy farms, forests and orchards across New&nbsp;Zealand, and leases each one to a specialist operator. We own the land. Our tenants run everything on it: the stock, the trees, the staff and the day-to-day decisions.</p>
+      <p>It’s a simple split that plays to each side’s strengths. Our tenants are dairy farmers, foresters and orchardists with years on the land and the scale to farm it well. Long leases, with rent linked to inflation, give them the security to invest in their operation. The average lease has around 12 years left to run.</p>
+      <p>Every lease includes our six sustainability commitments, covering soil, water, animals, people and the wider environment. We audit each property regularly, and our tenants report to us on how they’re tracking.</p>
+      <a class="btn btn--grass" href="sustainability.html#commitments">Our sustainability commitments</a>
+    </div>
+  </section>
+
+  <!-- 3. Tenant list, newest first (Charis, 30 Nov) -->
+  <section class="tn-list">
+    <h2 class="lh-head lh-head--h1 two-tone"><span class="dark">Our tenants across</span><span class="bright">New&nbsp;Zealand</span></h2>
+
+    <article class="tb" id="si-orchards">
+      <div class="tb-gal" aria-label="Photos of SI Orchards"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: fruit</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>SI Orchards</h3><img src="assets/img/landholdings/horticulture.png?v=2" alt="Horticulture"></div>
+        <p class="tb-meta">Horticulture · Central Otago · Our tenant since October 2024</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num">2024</div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>SI Orchards runs Southern Orchard near Roxburgh, on a 30-year lease. Roxburgh sits in the Clutha Valley, where long, dry summers and cool nights give fruit strong colour, natural sweetness and good storage life. Fruit has been grown commercially here for more than a century.</p><ul class="tb-props"><li><b>Southern Orchard</b><span>Otago</span><span>126&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb tb--flip" id="mm-forests">
+      <div class="tb-gal" aria-label="Photos of MM Forests"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: trees</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>MM Forests</h3><img src="assets/img/landholdings/forestry.png?v=2" alt="Forestry"></div>
+        <p class="tb-meta">Forestry · Manawatū-Whanganui · Our tenant since May 2024</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num">2024</div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>MM Forests manages M &amp; FTB, a production forest in the hill country of Manawatū-Whanganui, close to the forests Nateva leases from us. It is steep country with high rainfall and soils that suit commercial forestry.</p><ul class="tb-props"><li><b>M &amp; FTB</b><span>Manawatū-Whanganui</span><span>1,501&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb" id="kiwicrunch">
+      <div class="tb-gal" aria-label="Photos of KiwiCrunch"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: fruit</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>KiwiCrunch</h3><img src="assets/img/landholdings/horticulture.png?v=2" alt="Horticulture"></div>
+        <p class="tb-meta">Horticulture · Hawke’s Bay · Our tenant since February 2024</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num">2024</div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>KiwiCrunch Farms runs Twyford Orchard in Hawke’s Bay. Twyford sits on free-draining river terrace soils with long sunshine hours, close to the packhouses, coolstores and export links that make the district one of New Zealand’s leading pipfruit regions.</p><ul class="tb-props"><li><b><span class="x">X</span></b><span>Hawke’s Bay</span><span>97&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb tb--flip" id="nateva">
+      <div class="tb-gal" aria-label="Photos of Nateva"><div><img src="assets/img/tenants/stand-ins/nateva-standin-field-staff.jpg" alt="Two Nateva foresters in native bush" loading="lazy"></div><div><img src="assets/img/tenants/stand-ins/nateva-standin-team.jpg" alt="Nateva team members at work" loading="lazy"></div><div><img src="assets/img/tenants/stand-ins/nateva-standin-canopy.jpg" alt="Native forest canopy" loading="lazy"></div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>Nateva</h3><img src="assets/img/landholdings/forestry.png?v=2" alt="Forestry"></div>
+        <p class="tb-meta">Forestry · Manawatū-Whanganui · Our tenant since April 2023</p>
+        <p class="tb-line">Permanent and regenerating forest on land that is hard to farm, across more than 81,000 hectares of New&nbsp;Zealand.</p>
+        <div class="tb-figs"><div><div class="num">15+</div><div class="lbl">Years growing forest</div></div><div><div class="num">81,000+</div><div class="lbl">Hectares of forest managed</div></div><div><div class="num">70+</div><div class="lbl">People employed</div></div><div><div class="num">30m+</div><div class="lbl">Tonnes of CO₂ removed</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p>Nateva grows permanent and regenerating forest on land that is hard to farm. Formerly New Zealand Forest Leasing, it was founded more than 15 years ago by Matt Walsh and Bruce Miller.</p><p>Nateva employs more than 70 people, from foresters and ecologists to land managers, and works with more than 6,000 landowners. More than 96 percent of the trees it has planted are on land that would otherwise struggle to support productive farming.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3>Scale</h3><p>Over 81,000 hectares of forest managed across New Zealand, including around 63,780 hectares of permanent forest and more than 9,830 hectares of native trees.</p><h3>Led by science</h3><p>An independent team of forest scientists oversees pest control, replanting and carbon monitoring.</p><h3>Carbon removed</h3><p>Since it began, Nateva’s forests have removed more than 30 million tonnes of carbon dioxide from the atmosphere.</p><h3>6,000 landowners</h3><p>Nateva works with more than 6,000 landowners, who have received over $130 million in carbon income.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>Nateva leases three of our properties: Southern Skies, Pohonui and Piripiri. This steep hill country runs through the Mangamahu Valley toward the Pohonui and Taumatamaire ranges. As one connected block, it lets Nateva run pest control, replanting and carbon monitoring efficiently.</p><ul class="tb-props"><li><b>Southern Skies</b><span>Manawatū-Whanganui</span><span>2,307&nbsp;ha</span></li><li><b>Pohonui</b><span>Manawatū-Whanganui</span><span>737&nbsp;ha</span></li><li><b>Piripiri</b><span>Manawatū-Whanganui</span><span>1,105&nbsp;ha</span></li></ul><p class="tb-link"><a href="https://nateva.co.nz" target="_blank" rel="noopener">nateva.co.nz</a></p></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb" id="southern-farms">
+      <div class="tb-gal" aria-label="Photos of Southern Farms"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: stock</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>Southern Farms</h3><img src="assets/img/landholdings/pastoral.png?v=2" alt="Dairy"></div>
+        <p class="tb-meta">Dairy · Southland · Our tenant since June 2022</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num">2022</div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>Southern Farms has run Waitoru since we bought it in June 2022. The property was previously known as Argyle Downs.</p><ul class="tb-props"><li><b>Waitoru</b><span>Southland</span><span>564&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb tb--flip" id="southview-dairies">
+      <div class="tb-gal" aria-label="Photos of Southview Dairies Limited"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: stock</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>Southview Dairies Limited</h3><img src="assets/img/landholdings/pastoral.png?v=2" alt="Dairy"></div>
+        <p class="tb-meta">Dairy · Southland · Our tenant since June 2022</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num">2022</div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>Southview Dairies Limited has farmed Browns since we bought it in June 2022. The farm is in eastern Southland near Gore, where the Hokonui Hills meet flatter country to the east and reliable rainfall keeps pasture growing through a long season.</p><ul class="tb-props"><li><b>Browns</b><span>Southland</span><span>366&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb" id="vlg">
+      <div class="tb-gal" aria-label="Photos of VLG"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: stock</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>VLG</h3><img src="assets/img/landholdings/pastoral.png?v=2" alt="Dairy"></div>
+        <p class="tb-meta">Dairy · Canterbury and North Otago · Our tenant since April 2021</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num">2021</div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>VLG farms eight of our properties across Canterbury and North Otago, from irrigated flats to dryland hill country. Support blocks sit alongside the dairy farms, giving VLG room to move stock, rotate grazing and winter its herds across the group.</p><ul class="tb-props"><li><b>Makihiki</b><span>Canterbury</span><span>493&nbsp;ha</span></li><li><b>Riverside</b><span>Canterbury</span><span>494&nbsp;ha</span></li><li><b>Rocklea Downs</b><span>Canterbury</span><span>732&nbsp;ha</span></li><li><b>Bridge</b><span>Canterbury</span><span>513&nbsp;ha</span></li><li><b>Parkdale</b><span>Canterbury</span><span>595&nbsp;ha</span></li><li><b>Seaview</b><span>North Otago</span><span>505&nbsp;ha</span></li><li><b>McNaughtons</b><span>Canterbury</span><span>436&nbsp;ha</span></li><li><b>Crowes Road</b><span>Canterbury</span><span>142&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb tb--flip" id="fortuna-group">
+      <div class="tb-gal" aria-label="Photos of Fortuna Group"><div><img src="assets/img/tenants/stand-ins/fortuna-standin-pasture-check.jpg" alt="Two Fortuna farmers checking pasture with cows behind" loading="lazy"></div><div><img src="assets/img/tenants/stand-ins/fortuna-standin-team.jpg" alt="The Fortuna Group team in a dairy shed" loading="lazy"></div><div><img src="assets/img/tenants/stand-ins/fortuna-standin-cows-grazing.jpg" alt="Cows grazing on a Fortuna farm" loading="lazy"></div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>Fortuna Group</h3><img src="assets/img/landholdings/pastoral.png?v=2" alt="Dairy"></div>
+        <p class="tb-meta">Dairy · Southland · Our tenant since March 2021</p>
+        <p class="tb-line">A Southland family business that has grown from 216 cows in 1992 to 24 dairy farms.</p>
+        <div class="tb-figs"><div><div class="num">30+</div><div class="lbl">Years farming in Southland</div></div><div><div class="num">24</div><div class="lbl">Dairy farms</div></div><div><div class="num">17,000+</div><div class="lbl">Cows</div></div><div><div class="num">150</div><div class="lbl">Farmers</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p>Fortuna Group began in 1992, when David and Kay Dodunski moved south with their family and started milking 216 cows on 125 hectares. They grew farm by farm, and in 2012 brought their farms together as Fortuna Group.</p><p>Today Fortuna runs 24 dairy farms and six support blocks across Southland: more than 17,000 cows on 5,366 hectares. It describes its approach as farming with a 100-year lens.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3>Top-quartile results</h3><p>Its farms perform in the top quartile for Southland, producing around 7.7 million kilograms of milksolids a year.</p><h3>Its own training programme</h3><p>Many of its 150 farmers have come through the Fortuna Academy, the group’s own training programme.</p><h3>Land protected for good</h3><p>286 hectares are protected under QEII covenants, and around 15,000 native plants go in each year.</p><h3>A plan for every farm</h3><p>A dedicated Sustainability Manager and an Environment Plan for every farm. Fortuna works with Environment Southland to reduce emissions and improve freshwater.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>Fortuna has leased Mokoreta Farm since we bought it in March 2021.</p><ul class="tb-props"><li><b>Mokoreta Farm</b><span>Southland</span><span>456&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+    <article class="tb" id="williams-holdings">
+      <div class="tb-gal" aria-label="Photos of Williams Holdings Limited"><div>Photo X: the team at work</div><div>Photo X: owners or managers</div><div>Photo X: stock</div></div>
+      <div class="tb-copy">
+        <div class="tb-name"><h3>Williams Holdings Limited</h3><img src="assets/img/landholdings/pastoral.png?v=2" alt="Dairy"></div>
+        <p class="tb-meta">Dairy · Canterbury and Otago · Our tenant since X</p>
+        <p class="tb-line"><span class="x">X: one line on who they are and what they do best</span></p>
+        <div class="tb-figs"><div><div class="num"><span class="x">X</span></div><div class="lbl">Years operating</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Hectares farmed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">People employed</div></div><div><div class="num"><span class="x">X</span></div><div class="lbl">Our tenant since</div></div></div>
+        <div class="accordion">
+          <details><summary>Their story</summary><div class="answer"><p class="x">X: where they started, who founded the business and how it grew.</p><p class="x">X: what they farm today and at what scale. 120 to 200 words in all.</p></div></details>
+          <details><summary>Their expertise</summary><div class="answer"><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p><h3 class="x">X: proof point heading</h3><p class="x">X: one or two sentences on what proves it, such as results, awards, certifications, training or years of experience.</p></div></details>
+          <details><summary>The land they lease from us</summary><div class="answer"><p>Williams Holdings Limited farms our properties in Canterbury and Otago, including the Yellowstone group of farms.</p><ul class="tb-props"><li><b>Ryde Dairy</b><span>South Canterbury</span><span>270&nbsp;ha</span></li><li><b>Hill Dairy</b><span>South Canterbury</span><span>324&nbsp;ha</span></li><li><b>Kilmarnock</b><span>Canterbury</span><span>794&nbsp;ha</span></li><li><b>Waihao Downs</b><span>Canterbury</span><span>535&nbsp;ha</span></li><li><b>Tainui</b><span>Canterbury</span><span>434&nbsp;ha</span></li><li><b>ATS</b><span>Otago</span><span>1,644&nbsp;ha</span></li><li><b>Toi Puke</b><span>Otago</span><span>468&nbsp;ha</span></li><li><b>Willowview</b><span>Otago</span><span>787&nbsp;ha</span></li><li><b>Helenslea</b><span>Otago</span><span>588&nbsp;ha</span></li><li><b>Spreadeagle</b><span>Canterbury</span><span>304&nbsp;ha</span></li></ul></div></details>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 4. Signup band (heading option 1 of 3 from the copy draft) -->
+  <section class="op-signup">
+    <div class="inner">
+      <h3>From the paddock to your inbox</h3>
+      <p>News from our land and our tenants, plus company updates and market recaps.</p>
+      <form onsubmit="return false"><input type="email" placeholder="Your email address" aria-label="Email address"><button type="submit">Sign up</button></form>
+    </div>
+  </section>
+
+</main>
+<script>
+/* Tenant photos: match the copy with every accordion closed, so opening one doesn't stretch the photos (Charis, 30 Nov) */
+function tbFit() { document.querySelectorAll(".tb").forEach(function (t) {
+  var c = t.querySelector(".tb-copy"), h = c.offsetHeight;
+  t.querySelectorAll("details[open] .answer").forEach(function (a) { h -= a.offsetHeight; });
+  t.querySelector(".tb-gal").style.height = h + "px"; }); }
+tbFit(); window.addEventListener("resize", tbFit); window.addEventListener("load", tbFit);
+</script>
+<script src="assets/js/layout.js?v=27"></script>
+</body>
+</html>

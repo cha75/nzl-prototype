@@ -2,6 +2,7 @@
 <html lang="en-NZ">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The NZ dairy sector – A cornerstone of the NZL’s portfolio | NZ Rural Land Co (NZL)</title>
 <meta name="description" content="Why dairy land provides a reliable income base within a diversified rural land portfolio. By Carla Muller, Perrin Ag, in collaboration with NZ Rural Land Co (NZL).">
@@ -25,6 +26,15 @@
   .art-body h2:first-of-type { margin-top: 0; }
   .fig { margin: 30px 0; }
   .fig .chart { aspect-ratio: 16 / 9; background: var(--light); display: grid; place-items: center; padding: 20px; text-align: center; font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
+  .art-body .col > ul, .art-body .col > ol { margin: 0 0 20px; font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .art-body .col > ul { list-style: none; padding: 0; }
+  .art-body .col > ul > li { position: relative; padding-left: 42px; }
+  .art-body .col > ul > li::before { content: ""; position: absolute; left: 0; top: 12px; width: 30px; height: 1px; background: var(--grass-light); } /* line bullets, same as .card li */
+  .art-body .col > ol { padding-left: 20px; }
+  .art-body .col > ul > li + li, .art-body .col > ol > li + li { margin-top: 12px; }
+  .art-body .col > ul > li p, .art-body .col > ol > li p { margin: 0 0 12px; }
+  .art-body .col > ul > li p:last-child, .art-body .col > ol > li p:last-child { margin-bottom: 0; }
+  .fig img { display: block; width: 100%; height: auto; }
   .fig figcaption { margin-top: 10px; font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
   /* Pull quote: large and Light, wider than the text (approved in the wireframe) */
   .pq { position: relative; max-width: 928px; margin: 80px auto 80px; padding: 0 20px; font-size: var(--h2); line-height: var(--lh-h2); font-weight: 300; color: var(--grass); }
@@ -32,7 +42,7 @@
   /* End of article */
   .end { margin-top: 60px; padding-top: 30px; border-top: 1px solid var(--grass-light); }
   .author { display: flex; align-items: center; gap: 20px; }
-  .author .author-ph { flex: none; width: 80px; height: 80px; min-width: 80px; aspect-ratio: 1 / 1; padding: 0; border-radius: 50%; background: var(--ash); }
+  .author .author-ph { flex: none; width: 80px; height: 80px; min-width: 80px; aspect-ratio: 1 / 1; padding: 0; border-radius: 50%; background: var(--ash); object-fit: cover; }
   .author b { display: block; font-size: var(--body); line-height: var(--lh-body); color: var(--bottle); }
   .author span { font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
   .end ol { margin: 30px 0 0; padding-left: 20px; font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
@@ -73,7 +83,6 @@
     .more li h3 { font-size: var(--h6); line-height: var(--lh-h6); }
   }
 </style>
-<meta name="robots" content="noindex, nofollow">
 <link rel="stylesheet" href="https://use.typekit.net/wgn1jio.css">
 </head>
 <body data-root="">
@@ -160,9 +169,9 @@
     <div class="col">
       <h2>More insights</h2>
       <ul>
-        <li><a href="#"><span class="m">Diversification · X</span><h3>The Role of Land Use Diversification in Rural Land Investment</h3></a></li>
-        <li><a href="#"><span class="m">Markets · X</span><h3>Rural Land – A Compelling part of a Diversified Investment Strategy</h3></a></li>
-        <li><a href="#"><span class="m">Carbon and sustainability · X</span><h3>Understanding the NZ ETS changes and what they mean for your investment</h3></a></li>
+        <li><a href="insights-diversification-article.html"><span class="m">Diversification · Carla Muller</span><h3>The Role of Land Use Diversification in Rural Land Investment</h3></a></li>
+        <li><a href="insights-diversified-strategy-article.html"><span class="m">Markets · Carla Muller</span><h3>Rural Land – A Compelling part of a Diversified Investment Strategy</h3></a></li>
+        <li><a href="insights-ets-article.html"><span class="m">Carbon and sustainability · Richard Milsom</span><h3>Understanding the NZ ETS changes and what they mean for your investment</h3></a></li>
       </ul>
       <a class="link-arrow" href="options/insights-3.html">All insights</a>
     </div>
@@ -177,6 +186,6 @@
   </section>
 
 </main>
-<script src="assets/js/layout.js?v=26"></script>
+<script src="assets/js/layout.js?v=27"></script>
 </body>
 </html>
