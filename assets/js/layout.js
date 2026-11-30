@@ -6,7 +6,7 @@
   var NAV = [
     { label: "Portfolio", href: "#", sub: ["Landholdings", "Tenants"] },
     { label: "Sustainability", href: "sustainability.html" },
-    { label: "Investors", href: "#", sub: ["Overview", "How to invest", "Reports and presentations", "NZX announcements", "Dividends", "Company documents", "FAQ"] },
+    { label: "Investors", href: "#", sub: ["Overview", "How to invest", "Reports and presentations", "NZX announcements", "Company documents", "FAQ"] },
     { label: "News", href: "#", sub: ["Insights", "In the media"] },
     { label: "People", href: "our-people.html" },
     { label: "Contact", href: "contact.html" }
@@ -33,7 +33,7 @@
     '<div class="footer-main">' +
     '<div><img src="' + root + 'assets/img/nzl-lockup-white.png" alt="New Zealand Rural Land Co. The Rural Land Investors"></div>' +
     '<div><h4>Invest</h4><ul><li><a href="' + root + 'how-to-invest.html">How to invest</a></li><li><a href="#">Portfolio</a></li><li><a href="#">FAQ</a></li></ul></div>' +
-    '<div><h4>Investors</h4><ul><li><a href="#">Reports and presentations</a></li><li><a href="#">NZX announcements</a></li><li><a href="#">Dividends</a></li></ul></div>' +
+    '<div><h4>Investors</h4><ul><li><a href="' + root + 'reports-and-presentations.html">Reports and presentations</a></li><li><a href="#">NZX announcements</a></li><li><a href="' + root + 'company-documents.html">Company documents</a></li></ul></div>' +
     '<div><h4>Contact</h4><ul><li>PO Box 177 Shortland Street</li><li>Auckland 1050, New Zealand</li><li><a href="tel:+6492172905">+64 9 217 2905</a></li><li><a href="mailto:info@nzrlc.co.nz">info@nzrlc.co.nz</a></li></ul></div>' +
     "</div>" +
     '<div class="footer-legal"><span>&copy; 2026 New Zealand Rural Land Company Limited. NZX: NZL.</span><span><a href="#">Privacy policy</a> &nbsp;·&nbsp; <a href="#">Legal disclaimer</a></span></div>' +
