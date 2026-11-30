@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports and presentations | NZ Rural Land Co (NZL)</title>
+<meta name="description" content="Results, annual reports, presentations and results webinars from NZ Rural Land Co (NZL), from our first interim results in 2020 to today.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="assets/css/nzl.css?v=30w">
+<style>
+  /* Reports and presentations (Investors 4c), built by _tools/build_reports.py; styles copied from Company documents (Investors 4f). Built 30 Nov from the live Company Documents and Historical IPO Documents pages, which this page replaces.
+     Document rows are the Sustainability "Measured and reported" rows. Squarespace: text block with file links, or a list block. */
+
+  /* 1. White headline: same as Our People, Contact and How to invest */
+  .cd-hero { row-gap: 0; }
+  .cd-hero .copy { grid-column: 1 / -1; }
+  .cd-hero h1 { font-size: var(--display); line-height: var(--lh-display); font-weight: 700; letter-spacing: -0.02em; }
+  .cd-hero .lede { margin-top: 30px; max-width: 640px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--bottle-dark); }
+
+  /* 2 and 3. Document groups: heading left, rows right (Sustainability split) */
+  .cd-group { padding: var(--space-md) 0 0; }
+  .cd-group + .cd-group { padding-top: 60px; } /* smaller gap between sections (Charis, 30 Nov; was 120px) */
+  .cd-split { display: grid; grid-template-columns: 1fr 1fr; /* page split in half, documents in the right half, as Dan has it in Squarespace (Charis, 30 Nov) */ column-gap: var(--grid-gutter); margin: 0 var(--grid-margin); }
+  .cd-split > h2 { font-size: var(--h1); line-height: var(--lh-h1); font-weight: 700; letter-spacing: 0; color: var(--grass); } /* H1 size, Grass (Charis, 30 Nov) */
+  .cd-copy > p { max-width: 720px; font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .docs { list-style: none; margin: 40px 0 0; padding: 0; border-top: 1.5px solid var(--grass-light); }
+  .cd-split { padding-top: 20px; border-top: 1.5px solid var(--grass-light); } /* the rule above the first document runs across above the heading too (Charis, 30 Nov) */
+  .cd-copy > .docs:first-child { margin-top: 0; border-top: 0; }
+  .docs li { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; border-bottom: 1.5px solid var(--grass-light); }
+  .docs .t { font-size: var(--h6); line-height: var(--lh-h6); font-weight: 700; color: var(--bottle); }
+  .docs .t small { display: block; margin-top: 4px; font-size: var(--body-sm); line-height: var(--lh-body-sm); font-weight: 400; color: var(--smoke); }
+  .docs li:last-child { border-bottom: 0; } /* no line under the last document (Charis, 30 Nov) */
+  .docs a { font-size: var(--body-sm); font-weight: 700; color: var(--clover); white-space: nowrap; }
+
+  /* 4. Non-standard designation: full-width Grass tint, as on Sustainability, with the legal wording in an accordion */
+  .cd-nsd { margin-top: 60px; padding: var(--space-md) 0; background: var(--tint-grass); } /* same gap after the last document as between the other sections (Charis, 30 Nov) */
+  .cd-nsd .cd-split { padding-top: 0; border-top: 0; } /* no line across the top of the tinted block (Charis, 30 Nov) */
+  .cd-nsd .accordion { margin-top: 30px; max-width: 720px; border-top-width: 1.5px; }
+  .cd-nsd .answer p { font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .cd-nsd .answer p + p, .cd-nsd .answer ol + p, .cd-nsd .answer p + ol { margin-top: 16px; }
+  .cd-nsd .answer .fn { font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
+  .src { color: var(--smoke); }
+
+  /* 5. Signup band: same as the other pages */
+  .op-signup { margin: var(--space-lg) 0 0; min-height: 470px; display: flex; align-items: center; background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/signup-company-documents-aerial-pasture.jpg") center / cover no-repeat, var(--bottle); color: var(--white); } /* photo supplied by Charis, 30 Nov */
+  .cd-nsd + .op-signup { margin-top: 0; }
+  body:has(.op-signup) .site-footer { margin-top: 0; }
+  .op-signup .inner { width: 100%; padding: 60px var(--grid-margin); }
+  .op-signup h3 { font-size: var(--h3); line-height: var(--lh-h3); font-weight: 700; letter-spacing: 0; color: var(--white); }
+  .op-signup p { margin: 20px 0 0; max-width: 620px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--white); }
+  .op-signup form { margin-top: 60px; display: flex; max-width: 430px; }
+  .op-signup input { flex: 1; min-width: 0; height: 40px; padding: 0 20px; border: 1px solid var(--white); border-right: 0; background: transparent; color: var(--white); font: 400 var(--body) var(--font); }
+  .op-signup input::placeholder { color: var(--white); opacity: .85; }
+  .op-signup button { height: 40px; padding: 0 40px; border: 1px solid var(--white); background: var(--white); color: var(--bottle); font: 700 var(--body-sm) var(--font); cursor: pointer; }
+  .op-signup button:hover { background: var(--tint-mint); }
+
+  @media (max-width: 1023px) {
+    .cd-split { grid-template-columns: 1fr; row-gap: 30px; }
+  }
+
+  /* Reports: several links per entry, under the title */
+  .docs li { padding: 30px 0; } /* more space between documents (Charis, 30 Nov; was 20px) */
+  .docs .body { display: flex; flex-direction: column; gap: 10px; }
+  .docs .thumb { position: relative; display: block; width: 320px; margin: 6px 0 0; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bottle-dark); }
+  .docs .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+  .docs .thumb::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(255, 255, 255, .92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23004b29'/%3E%3C/svg%3E") center / 22px no-repeat; } /* play button */
+  .docs .thumb:hover img { transform: scale(1.04); }
+
+  .docs .links { display: flex; flex-direction: column; align-items: flex-start; row-gap: 8px; } /* links stacked, one per line (Charis, 30 Nov) */
+  .docs .links .vid::before { content: "▶"; margin-right: 6px; font-size: 10px; vertical-align: 1px; }
+  .cd-videos { margin-top: 60px; padding: var(--space-md) 0; background: var(--tint-grass); }
+  .cd-videos .cd-split { padding-top: 0; border-top: 0; }
+  .cd-videos + .op-signup { margin-top: 0; }
+  @media (max-width: 767px) { /* phones: each link a full-width row at least 44px high, easy to tap (Charis, 30 Nov) */
+    .cd-group { padding-top: 40px; }
+    .cd-group + .cd-group { padding-top: 40px; }
+    .docs li { padding: 24px 0; }
+    .docs .body { width: 100%; }
+    .docs .links { width: 100%; row-gap: 0; align-items: stretch; margin-top: 6px; border-top: 1px solid var(--ash); }
+    .docs .links a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; border-bottom: 1px solid var(--ash); font-size: var(--body); text-decoration: none; }
+    .docs .links a::after { content: "↓"; font-weight: 400; }
+    .docs .thumb { width: 100%; margin-top: 16px; }
+  }
+</style>
+<link rel="stylesheet" href="https://use.typekit.net/wgn1jio.css">
+</head>
+<body data-root="">
+<main class="page">
+
+  <!-- 1. Headline -->
+  <section class="cd-hero grid-7 pad-md">
+    <div class="copy">
+      <h1 class="two-tone"><span class="bright">On the record</span><span class="dark">Year by year</span></h1>
+      <p class="lede">Results, annual meetings and investor webinars since we listed in 2020, plus an introduction to NZ Rural Land Co (NZL) and how owning rural land through the share market works.</p>
+    </div>
+  </section>
+
+  <!-- 2. One section per year, newest first -->
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2026</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Interim results<small>27 August 2026</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/478629/attachment/475508/478629-475508.pdf" target="_blank" rel="noopener">Market release</a><a href="https://api.nzx.com/public/announcement/478629/attachment/475511/478629-475511.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://api.nzx.com/public/announcement/478629/attachment/475509/478629-475509.pdf" target="_blank" rel="noopener">Financial statements</a></span></div></li>
+          <li><div class="body"><span class="t">Annual meeting<small>20 May 2026</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/472909/attachment/468739/472909-468739.pdf" target="_blank" rel="noopener">Chair’s address</a><a href="https://api.nzx.com/public/announcement/472909/attachment/468740/472909-468740.pdf" target="_blank" rel="noopener">Presentation</a><a href="https://www.nzrlc.co.nz/s/AGM-minutes-2026.pdf" target="_blank" rel="noopener">Minutes</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2025</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Full year results<small>31 December 2025</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/468308/attachment/463451/468308-463451.pdf" target="_blank" rel="noopener">Market release</a><a href="https://api.nzx.com/public/announcement/468308/attachment/463396/468308-463396.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://api.nzx.com/public/announcement/468308/attachment/463443/468308-463443.pdf" target="_blank" rel="noopener">Annual report</a></span><a class="thumb" href="https://vimeo.com/1169740303" target="_blank" rel="noopener" aria-label="Watch: Full year results"><img src="https://i.vimeocdn.com/video/2128620177-043e369f7581740531f4a7e6d80ba564185ce3a867ec61bd1187d9e64666f01c-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Interim results<small>21 August 2025</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/457271/attachment/450170/457271-450170.pdf" target="_blank" rel="noopener">Market release</a><a href="https://api.nzx.com/public/announcement/457276/attachment/450202/457276-450202.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://api.nzx.com/public/announcement/457271/attachment/450172/457271-450172.pdf" target="_blank" rel="noopener">Financial statements</a></span><a class="thumb" href="https://vimeo.com/1114143912" target="_blank" rel="noopener" aria-label="Watch: Interim results"><img src="https://i.vimeocdn.com/video/2052816555-67d45c2601816f90f5de90229410e5cc7a85824b3d0793e5734b5dd1ed68113c-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Annual meeting<small>21 May 2025</small></span><span class="links"><a href="https://www.nzrlc.co.nz/s/NZL-Chair-Address-to-ASM-FY25.pdf" target="_blank" rel="noopener">Chair’s address</a><a href="https://www.nzrlc.co.nz/s/NZL-ASM-Presentation-FY25.pdf" target="_blank" rel="noopener">Presentation</a><a href="https://www.nzrlc.co.nz/s/AGM-minutes-2025.pdf" target="_blank" rel="noopener">Minutes</a></span><a class="thumb" href="https://vimeo.com/1088613558" target="_blank" rel="noopener" aria-label="Watch: Annual meeting"><img src="https://i.vimeocdn.com/video/2020876103-a4a336d57f7338697badb10f54e9d4e523dec66fb9e799d21d22cb6a1b179047-d_640" alt="" loading="lazy"></a></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2024</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Full year results<small>31 December 2024</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/447590/attachment/438681/447590-438681.pdf" target="_blank" rel="noopener">Market release</a><a href="https://api.nzx.com/public/announcement/447590/attachment/438682/447590-438682.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://api.nzx.com/public/announcement/449164/attachment/440514/449164-440514.pdf" target="_blank" rel="noopener">Annual report</a></span></div></li>
+          <li><div class="body"><span class="t">Interim results<small>29 August 2024</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/437146/attachment/426120/437146-426120.pdf" target="_blank" rel="noopener">Market release</a><a href="https://api.nzx.com/public/announcement/437146/attachment/426126/437146-426126.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://api.nzx.com/public/announcement/437146/attachment/426125/437146-426125.pdf" target="_blank" rel="noopener">Financial statements</a></span><a class="thumb" href="https://vimeo.com/1006544297" target="_blank" rel="noopener" aria-label="Watch: Interim results"><img src="https://i.vimeocdn.com/video/1923269850-413ad83bd8b400853be325f1cd39cc93fee41c6fad616e751d3d1dda938b10e4-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Annual meeting<small>24 May 2024</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/431672/attachment/419243/431672-419243.pdf" target="_blank" rel="noopener">Chair’s address</a><a href="https://api.nzx.com/public/announcement/431672/attachment/419244/431672-419244.pdf" target="_blank" rel="noopener">Presentation</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2023</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Full year results<small>31 December 2023</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/427059/413861.pdf" target="_blank" rel="noopener">Market release</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/427059/413862.pdf" target="_blank" rel="noopener">Results presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/428697/415736.pdf" target="_blank" rel="noopener">Annual report</a></span><a class="thumb" href="https://vimeo.com/919763244" target="_blank" rel="noopener" aria-label="Watch: Full year results"><img src="https://i.vimeocdn.com/video/1809400180-0a09510ac3f58f6666930d4f688bfc542cd79172f825328544c90ec04ba1d45c-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Interim results<small>30 June 2023</small></span><span class="links"><a href="https://www.nzrlc.co.nz/s/Final-HY23-Results-Announcement-250823.pdf" target="_blank" rel="noopener">Market release</a><a href="https://www.nzrlc.co.nz/s/Final-Half-Year-Results-Presentation-250823-FINAL-fbcw.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://www.nzrlc.co.nz/s/NZ-Rural-Land-Co-FY-June-2023-Financial-Statements-23082023-003-Signed-Final.pdf" target="_blank" rel="noopener">Financial statements</a></span><a class="thumb" href="https://vimeo.com/859608938" target="_blank" rel="noopener" aria-label="Watch: Interim results"><img src="https://i.vimeocdn.com/video/1717467729-fbdaf15888ab6bac69bfa433283e0b53136df9fa6f387bc44d517ce3d4b48b63-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Annual meeting<small>23 June 2023</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/413544/396987.pdf" target="_blank" rel="noopener">Chair’s address</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/413544/397002.pdf" target="_blank" rel="noopener">Presentation</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2022</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Full year results<small>31 December 2022</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407532/389759.pdf" target="_blank" rel="noopener">Market release</a><a href="https://www.nzrlc.co.nz/s/NZL-FY22-Results-Presentation-1-March-2023.pdf" target="_blank" rel="noopener">Results presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/409328/391876.pdf" target="_blank" rel="noopener">Annual report</a></span></div></li>
+          <li><div class="body"><span class="t">Sharesies webinar with Richard Milsom<small>10 August 2022</small></span><a class="thumb" href="https://www.youtube.com/watch?v=ZE5JRFV1l4U" target="_blank" rel="noopener" aria-label="Watch: Sharesies webinar with Richard Milsom"><img src="https://i.ytimg.com/vi/ZE5JRFV1l4U/hqdefault.jpg" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Full year results<small>30 June 2022</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/397670/377607.pdf" target="_blank" rel="noopener">Market release</a><a href="https://www.nzrlc.co.nz/s/NZL-FY22-Annual-Results-Presentation-for-Period-Ending-30-June-2022-26-August-2022.pdf" target="_blank" rel="noopener">Results presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/399052/379302.pdf" target="_blank" rel="noopener">Annual report</a></span><a class="thumb" href="https://vimeo.com/751045853/ea2273ba52" target="_blank" rel="noopener" aria-label="Watch: Full year results"><img src="https://i.vimeocdn.com/video/1510025103-33e259a44dd7a23a12cdccbe93528bffecc75bdd138a79d1b2370f7b59217c21-d_640" alt="" loading="lazy"></a></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2021</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Interim results<small>31 December 2021</small></span><span class="links"><a href="https://www.nzrlc.co.nz/s/NZL-HY22-Commentary-22-February-2022-3jsa.pdf" target="_blank" rel="noopener">Market release</a><a href="https://www.nzrlc.co.nz/s/NZL-HY22-Presentation-22-February-2022-yyh8.pdf" target="_blank" rel="noopener">Results presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/387676/365085.pdf" target="_blank" rel="noopener">Financial statements</a></span><a class="thumb" href="https://vimeo.com/751045065/e44df83ed1" target="_blank" rel="noopener" aria-label="Watch: Interim results"><img src="https://i.vimeocdn.com/video/1510023457-9680300c13ca2ab686900090115f4c7929c7b9349ede37560c911d17b1ea21bc-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Full year results<small>30 June 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/378211/353578.pdf" target="_blank" rel="noopener">Market release</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/378211/353579.pdf" target="_blank" rel="noopener">Results presentation</a><a href="https://www.nzrlc.co.nz/s/NZL-Annual-Report-Period-Ending-30-June-2021-4ywx.pdf" target="_blank" rel="noopener">Annual report</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>2020</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">Interim results<small>31 December 2020</small></span><span class="links"><a href="https://www.nzrlc.co.nz/s/NZL-IN2.PDF" target="_blank" rel="noopener">Market release</a><a href="https://www.nzrlc.co.nz/s/NZL-IN1.PDF" target="_blank" rel="noopener">Results presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/368331/341413.pdf" target="_blank" rel="noopener">Interim report</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Other videos from the live Videos page -->
+  <section class="cd-videos">
+    <div class="cd-split">
+      <h2>Webinars<br> and videos</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t">NZL introductory video<small>March 2023</small></span><a class="thumb" href="https://vimeo.com/812258110/52105842e9" target="_blank" rel="noopener" aria-label="Watch: NZL introductory video"><img src="https://i.vimeocdn.com/video/1642316781-83e1329763a500ec9dea654a39cf3d7b10b33495ada4af355ecd64bc0fa883f9-d_640" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">How anyone can own farmland<small>Sharesies</small></span><a class="thumb" href="https://www.youtube.com/watch?v=Rv4samlrWjw" target="_blank" rel="noopener" aria-label="Watch: How anyone can own farmland"><img src="https://i.ytimg.com/vi/Rv4samlrWjw/hqdefault.jpg" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">NZX Virtual Investor Event<small>18 October 2022</small></span><a class="thumb" href="https://www.youtube.com/watch?v=4u8lI72fHqQ" target="_blank" rel="noopener" aria-label="Watch: NZX Virtual Investor Event"><img src="https://i.ytimg.com/vi/4u8lI72fHqQ/hqdefault.jpg" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">NZX Spotlight: New Zealand Rural Land Company<small>NZX</small></span><a class="thumb" href="https://www.youtube.com/watch?v=3d1IFBdp12c" target="_blank" rel="noopener" aria-label="Watch: NZX Spotlight: New Zealand Rural Land Company"><img src="https://i.ytimg.com/vi/3d1IFBdp12c/hqdefault.jpg" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">NZX Retail Investor Webinar<small>9 June 2021</small></span><a class="thumb" href="https://www.youtube.com/watch?v=0JnYB94a3xI" target="_blank" rel="noopener" aria-label="Watch: NZX Retail Investor Webinar"><img src="https://i.ytimg.com/vi/0JnYB94a3xI/hqdefault.jpg" alt="" loading="lazy"></a></div></li>
+          <li><div class="body"><span class="t">Our listing on the NZX<small>December 2020</small></span><a class="thumb" href="https://vimeo.com/754098760/18bca74778" target="_blank" rel="noopener" aria-label="Watch: Our listing on the NZX"><img src="https://i.vimeocdn.com/video/1515330453-ddeb2b5295eb7955238834a9a0687efeb5b3d7fadf8dd250aa101ae392718ee4-d_640" alt="" loading="lazy"></a></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Signup band -->
+  <section class="op-signup">
+    <div class="inner">
+      <h3>From the boardroom to the paddock</h3>
+      <p>Our results, NZX announcements and news from our land, sent straight to your inbox.</p>
+      <form onsubmit="return false"><input type="email" placeholder="Your email address" aria-label="Email address"><button type="submit">Sign up</button></form>
+    </div>
+  </section>
+
+</main>
+<script src="assets/js/layout.js?v=29"></script>
+</body>
+</html>
