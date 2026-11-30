@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company documents | NZ Rural Land Co (NZL)</title>
+<meta name="description" content="Governance and policy documents for NZ Rural Land Co (NZL), including our constitution, management agreement and continuous disclosure policy, plus our 2020 IPO documents.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="assets/css/nzl.css?v=30w">
+<style>
+  /* Company documents (Investors 4f). Built 30 Nov from the live Company Documents and Historical IPO Documents pages, which this page replaces.
+     Document rows are the Sustainability "Measured and reported" rows. Squarespace: text block with file links, or a list block. */
+
+  /* 1. White headline: same as Our People, Contact and How to invest */
+  .cd-hero { row-gap: 0; }
+  .cd-hero .copy { grid-column: 1 / -1; }
+  .cd-hero h1 { font-size: var(--display); line-height: var(--lh-display); font-weight: 700; letter-spacing: -0.02em; }
+  .cd-hero .lede { margin-top: 30px; max-width: 640px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--bottle-dark); }
+
+  /* 2 and 3. Document groups: heading left, rows right (Sustainability split) */
+  .cd-group { padding: var(--space-md) 0 0; }
+  .cd-group + .cd-group { padding-top: 60px; } /* smaller gap between sections (Charis, 30 Nov; was 120px) */
+  .cd-split { display: grid; grid-template-columns: 1fr 1fr; /* page split in half, documents in the right half, as Dan has it in Squarespace (Charis, 30 Nov) */ column-gap: var(--grid-gutter); margin: 0 var(--grid-margin); }
+  .cd-split > h2 { font-size: var(--h1); line-height: var(--lh-h1); font-weight: 700; letter-spacing: 0; color: var(--grass); } /* H1 size, Grass (Charis, 30 Nov) */
+  .cd-copy > p { max-width: 720px; font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .docs { list-style: none; margin: 40px 0 0; padding: 0; border-top: 1.5px solid var(--grass-light); }
+  .cd-split { padding-top: 20px; border-top: 1.5px solid var(--grass-light); } /* the rule above the first document runs across above the heading too (Charis, 30 Nov) */
+  .cd-copy > .docs:first-child { margin-top: 0; border-top: 0; }
+  .docs li { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; border-bottom: 1.5px solid var(--grass-light); }
+  .docs .t { font-size: var(--h6); line-height: var(--lh-h6); font-weight: 700; color: var(--bottle); }
+  .docs .t small { display: block; margin-top: 4px; font-size: var(--body-sm); line-height: var(--lh-body-sm); font-weight: 400; color: var(--smoke); }
+  .docs li:last-child { border-bottom: 0; } /* no line under the last document (Charis, 30 Nov) */
+  .docs a { font-size: var(--body-sm); font-weight: 700; color: var(--clover); white-space: nowrap; }
+
+  /* 4. Non-standard designation: full-width Grass tint, as on Sustainability, with the legal wording in an accordion */
+  .cd-nsd { margin-top: 60px; padding: var(--space-md) 0; background: var(--tint-grass); } /* same gap after the last document as between the other sections (Charis, 30 Nov) */
+  .cd-nsd .cd-split { padding-top: 0; border-top: 0; } /* no line across the top of the tinted block (Charis, 30 Nov) */
+  .cd-nsd .accordion { margin-top: 30px; max-width: 720px; border-top-width: 1.5px; }
+  .cd-nsd .answer p { font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .cd-nsd .answer p + p, .cd-nsd .answer ol + p, .cd-nsd .answer p + ol { margin-top: 16px; }
+  .cd-nsd .answer .fn { font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
+  .src { color: var(--smoke); }
+
+  /* 5. Signup band: same as the other pages */
+  .op-signup { margin: var(--space-lg) 0 0; min-height: 470px; display: flex; align-items: center; background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/signup-company-documents-aerial-pasture.jpg") center / cover no-repeat, var(--bottle); color: var(--white); } /* photo supplied by Charis, 30 Nov */
+  .cd-nsd + .op-signup { margin-top: 0; }
+  body:has(.op-signup) .site-footer { margin-top: 0; }
+  .op-signup .inner { width: 100%; padding: 60px var(--grid-margin); }
+  .op-signup h3 { font-size: var(--h3); line-height: var(--lh-h3); font-weight: 700; letter-spacing: 0; color: var(--white); }
+  .op-signup p { margin: 20px 0 0; max-width: 620px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--white); }
+  .op-signup form { margin-top: 60px; display: flex; max-width: 430px; }
+  .op-signup input { flex: 1; min-width: 0; height: 40px; padding: 0 20px; border: 1px solid var(--white); border-right: 0; background: transparent; color: var(--white); font: 400 var(--body) var(--font); }
+  .op-signup input::placeholder { color: var(--white); opacity: .85; }
+  .op-signup button { height: 40px; padding: 0 40px; border: 1px solid var(--white); background: var(--white); color: var(--bottle); font: 700 var(--body-sm) var(--font); cursor: pointer; }
+  .op-signup button:hover { background: var(--tint-mint); }
+
+  @media (max-width: 1023px) {
+    .cd-split { grid-template-columns: 1fr; row-gap: 30px; }
+  }
+</style>
+<link rel="stylesheet" href="https://use.typekit.net/wgn1jio.css">
+</head>
+<body data-root="">
+<main class="page">
+
+  <!-- 1. Headline -->
+  <section class="cd-hero grid-7 pad-md">
+    <div class="copy">
+      <h1 class="two-tone"><span class="bright">The rules we live by</span><span class="dark">In black and white</span></h1>
+      <p class="lede">The policies and agreements that set out how NZ Rural Land Co (NZL) is run, and the documents from our listing on the NZX in 2020.</p>
+    </div>
+  </section>
+
+  <!-- 2. Governance and policy documents (links from the live site) -->
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>Governance<br> and policy</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><span class="t">Constitution<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/Constitution" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Management Agreement<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/AMENDE1.PDF" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Company Policy Documents<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/NZL-NZRLILP-Policies-010426-FINAL.pdf" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Acquisitions, Tenant and Leasing Policy<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/NZRLCA2-aekd.PDF" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Capital Management Policy<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/Capital-Management-Policy.pdf" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Continuous Disclosure Policy<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/Continuous-Disclosure-Policy.pdf" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">External Audit Independence Policy<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/External-Audit-Independence-Policy.pdf" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Takeover Response Protocol<small>PDF</small></span><a href="https://www.nzrlc.co.nz/s/NZL-Takeover-Response-Protocol.pdf" target="_blank" rel="noopener">Download</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. IPO documents (was the separate Historical IPO Documents page) -->
+  <section class="cd-group">
+    <div class="cd-split">
+      <h2>IPO documents</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><span class="t">Product Disclosure Statement<small>PDF · 16 November 2020</small></span><a href="https://www.nzrlc.co.nz/s/NZRLC-Product-Disclosure-Statement-16-November-2020.pdf" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">IPO Fact Sheet<small>PDF · 16 November 2020</small></span><a href="https://www.nzrlc.co.nz/s/NZRLC-IPO-Fact-Sheet-16-November-2020.pdf" target="_blank" rel="noopener">Download</a></li>
+          <li><span class="t">Fee Structure and Comparison<small>PDF · 16 November 2020</small></span><a href="https://www.nzrlc.co.nz/s/NZRLC-Fee-Structure-Comparison-16-November-2020.pdf" target="_blank" rel="noopener">Download</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Non-standard designation: legal wording as on the live site, unedited -->
+  <section class="cd-nsd">
+    <div class="cd-split">
+      <h2>Non-standard designation</h2>
+      <div class="cd-copy">
+        <p>Our shares are listed on the NZX with a non-standard designation, because the constitution limits how many shares can be held by overseas investors. If you're an overseas investor, please read the explanation below.</p>
+        <div class="accordion">
+          <details><summary>How the non-standard designation affects overseas investors</summary><div class="answer">
+            <p>NZRLC is listed on the NZX Market with a non-standard designation in accordance with NZX Listing Rule 8.1.6(b). This designation applies because, ordinarily, an NZX listed entity would not restrict transfers of its quoted financial products based on a transferee’s Overseas Person<sup>1</sup> status.</p>
+            <p>Overseas Persons are subject to restrictions on acquiring and holding NZRLC financial products under NZRLC’s constitution. This is because NZRLC will acquire Sensitive Land<sup>2</sup> and it is a strategic advantage for NZRLC to not be subject to the consent requirements of the Overseas Investment Act 2005. If Overseas Persons hold a high enough proportion of NZRLC’s financial products, NZRLC itself becomes an Overseas Person and subject to the requirement to obtain consent.</p>
+            <p>The restrictions under the NZRLC constitution are:</p>
+            <p>The NZRLC Board has the power to refuse to register a transfer of financial products if registration would cause NZRLC to become an Overseas Person. NZRLC can, under current law, become an Overseas Person itself if 25% or more of all financial products become held by Overseas Persons (in aggregate). The NZX Listing Rules usually permit a listed entity to only refuse to register transfers on very limited grounds and prohibit a listed entity from requiring the provision of additional documentation or information for a transfer to be registered. However, NZX has approved NZRLC having this additional restriction in its constitution and NZRLC may, in practice, request information from a transferee to verify whether they are an Overseas Person.</p>
+            <p>Under clause 6.4 of NZRLC’s constitution, if a transfer to an Overseas Person has been registered and caused NZRLC to become an Overseas Person, the Board may resolve that those financial products are forfeited by the Overseas Person transferee. The forfeiture can be only in respect of such number of financial products which is necessary for NZRLC to cease being an Overseas Person. The effect of the NZRLC Board resolving to forfeit such financial products is that the NZRLC Board may then sell those financial products on behalf of the transferee. The proceeds of such sale shall first be applied to the costs and expenses of the sale and the residue will then be paid to the transferee concerned.</p>
+            <p>Other than the foreign ownership restrictions set out above, the key features of NZRLC’s financial products do not differ from those that apply to financial products in a New Zealand company listed on the NZX Market generally.</p>
+            <p class="fn"><sup>1</sup> Overseas Person has the meaning given to that term in the Overseas Investment Act 2005.<br><sup>2</sup> Sensitive land has the meaning given to that term in the Overseas Investment Act 2005.</p>
+          </div></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Signup band -->
+  <section class="op-signup">
+    <div class="inner">
+      <h3>From the boardroom to the paddock</h3>
+      <p>Our results, NZX announcements and news from our land, sent straight to your inbox.</p>
+      <form onsubmit="return false"><input type="email" placeholder="Your email address" aria-label="Email address"><button type="submit">Sign up</button></form>
+    </div>
+  </section>
+
+</main>
+<script src="assets/js/layout.js?v=28"></script>
+</body>
+</html>
