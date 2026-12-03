@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NZX announcements | NZ Rural Land Co (NZL)</title>
+<meta name="description" content="Every NZX announcement from NZ Rural Land Co (NZL) since we listed in December 2020: results, acquisitions, distributions, annual meetings and market updates.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="assets/css/nzl.css?v=30w">
+<style>
+  /* NZX announcements (Investors 4d), built by _tools/build_nzx.py; styles copied from Reports and presentations (Investors 4c), which styles copied from Company documents (Investors 4f). Built 30 Nov from the live Company Documents and Historical IPO Documents pages, which this page replaces.
+     Document rows are the Sustainability "Measured and reported" rows. Squarespace: text block with file links, or a list block. */
+
+  /* 1. White headline: same as Our People, Contact and How to invest */
+  .cd-hero { row-gap: 0; }
+  .cd-hero .copy { grid-column: 1 / -1; }
+  .cd-hero h1 { font-size: var(--display); line-height: var(--lh-display); font-weight: 700; letter-spacing: -0.02em; }
+  .cd-hero .lede { margin-top: 30px; max-width: 640px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--bottle-dark); }
+
+  /* 2 and 3. Document groups: heading left, rows right (Sustainability split) */
+  .cd-group { padding: var(--space-md) 0 0; }
+  .cd-group + .cd-group { padding-top: 60px; } /* smaller gap between sections (Charis, 30 Nov; was 120px) */
+  .cd-split { display: grid; grid-template-columns: 1fr 1fr; /* page split in half, documents in the right half, as Dan has it in Squarespace (Charis, 30 Nov) */ column-gap: var(--grid-gutter); margin: 0 var(--grid-margin); }
+  .cd-split > h2 { font-size: var(--h1); line-height: var(--lh-h1); font-weight: 700; letter-spacing: 0; color: var(--grass); } /* H1 size, Grass (Charis, 30 Nov) */
+  .cd-copy > p { max-width: 720px; font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .docs { list-style: none; margin: 40px 0 0; padding: 0; border-top: 1.5px solid var(--grass-light); }
+  .cd-split { padding-top: 20px; border-top: 1.5px solid var(--grass-light); } /* the rule above the first document runs across above the heading too (Charis, 30 Nov) */
+  .cd-copy > .docs:first-child { margin-top: 0; border-top: 0; }
+  .docs li { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 0; border-bottom: 1.5px solid var(--grass-light); }
+  .docs .t { font-size: var(--h6); line-height: var(--lh-h6); font-weight: 700; color: var(--bottle); }
+  .docs .t small { display: block; margin-top: 4px; font-size: var(--body-sm); line-height: var(--lh-body-sm); font-weight: 400; color: var(--smoke); }
+  .docs li:last-child { border-bottom: 0; } /* no line under the last document (Charis, 30 Nov) */
+  .docs a { font-size: var(--body-sm); font-weight: 700; color: var(--clover); white-space: nowrap; }
+
+  /* 4. Non-standard designation: full-width Grass tint, as on Sustainability, with the legal wording in an accordion */
+  .cd-nsd { margin-top: 60px; padding: var(--space-md) 0; background: var(--tint-grass); } /* same gap after the last document as between the other sections (Charis, 30 Nov) */
+  .cd-nsd .cd-split { padding-top: 0; border-top: 0; } /* no line across the top of the tinted block (Charis, 30 Nov) */
+  .cd-nsd .accordion { margin-top: 30px; max-width: 720px; border-top-width: 1.5px; }
+  .cd-nsd .answer p { font-size: var(--body); line-height: var(--lh-body); color: var(--bottle-dark); }
+  .cd-nsd .answer p + p, .cd-nsd .answer ol + p, .cd-nsd .answer p + ol { margin-top: 16px; }
+  .cd-nsd .answer .fn { font-size: var(--body-sm); line-height: var(--lh-body-sm); color: var(--smoke); }
+  .src { color: var(--smoke); }
+
+  /* 5. Signup band: same as the other pages */
+  .op-signup { margin: var(--space-lg) 0 0; min-height: 470px; display: flex; align-items: center; background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/signup-company-documents-aerial-pasture.jpg") center / cover no-repeat, var(--bottle); color: var(--white); } /* photo supplied by Charis, 30 Nov */
+  .cd-nsd + .op-signup { margin-top: 0; }
+  body:has(.op-signup) .site-footer { margin-top: 0; }
+  .op-signup .inner { width: 100%; padding: 60px var(--grid-margin); }
+  .op-signup h3 { font-size: var(--h3); line-height: var(--lh-h3); font-weight: 700; letter-spacing: 0; color: var(--white); }
+  .op-signup p { margin: 20px 0 0; max-width: 620px; font-size: var(--body-lg); line-height: var(--lh-body-lg); color: var(--white); }
+  .op-signup form { margin-top: 60px; display: flex; max-width: 430px; }
+  .op-signup input { flex: 1; min-width: 0; height: 40px; padding: 0 20px; border: 1px solid var(--white); border-right: 0; background: transparent; color: var(--white); font: 400 var(--body) var(--font); }
+  .op-signup input::placeholder { color: var(--white); opacity: .85; }
+  .op-signup button { height: 40px; padding: 0 40px; border: 1px solid var(--white); background: var(--white); color: var(--bottle); font: 700 var(--body-sm) var(--font); cursor: pointer; }
+  .op-signup button:hover { background: var(--tint-mint); }
+
+  @media (max-width: 1023px) {
+    .cd-split { grid-template-columns: 1fr; row-gap: 30px; }
+  }
+
+  /* Reports: several links per entry, under the title */
+  .docs li { padding: 30px 0; } /* more space between documents (Charis, 30 Nov; was 20px) */
+  .docs .body { display: flex; flex-direction: column; gap: 10px; }
+  .docs .thumb { position: relative; display: block; width: 320px; margin: 6px 0 0; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bottle-dark); }
+  .docs .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+  .docs .thumb::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: rgba(255, 255, 255, .92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23004b29'/%3E%3C/svg%3E") center / 22px no-repeat; } /* play button */
+  .docs .thumb:hover img { transform: scale(1.04); }
+
+  .docs .links { display: flex; flex-direction: column; align-items: flex-start; row-gap: 8px; } /* links stacked, one per line (Charis, 30 Nov) */
+  .docs .links .vid::before { content: "▶"; margin-right: 6px; font-size: 10px; vertical-align: 1px; }
+  .cd-videos { margin-top: 60px; padding: var(--space-md) 0; background: var(--tint-grass); }
+  .cd-videos .cd-split { padding-top: 0; border-top: 0; }
+  .cd-videos + .op-signup { margin-top: 0; }
+  @media (max-width: 767px) { /* phones: each link a full-width row at least 44px high, easy to tap (Charis, 30 Nov) */
+    .cd-group { padding-top: 40px; }
+    .cd-group + .cd-group { padding-top: 40px; }
+    .docs li { padding: 24px 0; }
+    .docs .body { width: 100%; }
+    .docs .links { width: 100%; row-gap: 0; align-items: stretch; margin-top: 6px; border-top: 1px solid var(--ash); }
+    .docs .links a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; border-bottom: 1px solid var(--ash); font-size: var(--body); text-decoration: none; }
+    .docs .links a::after { content: "↓"; font-weight: 400; }
+    .docs .thumb { width: 100%; margin-top: 16px; }
+  }
+
+  /* NZX announcements: the title is the link to the announcement; any extra documents sit under it */
+  .docs .t .title { color: var(--bottle); text-decoration: none; white-space: normal; } /* long titles wrap */
+  .docs .links a { white-space: normal; }
+  .cd-copy { min-width: 0; }
+  .docs .t .title:hover { color: var(--clover); text-decoration: underline; }
+  .docs .t small { margin-top: 6px; }
+  /* Jump to a year: Squarespace text block with anchor links */
+  .nzx-years { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 40px; }
+  .nzx-years a { font-size: var(--h6); line-height: var(--lh-h6); font-weight: 700; color: var(--clover); }
+  .cd-group { scroll-margin-top: 100px; }
+  @media (max-width: 767px) {
+    .cd-hero h1 { font-size: 10.4vw; line-height: 1.15; } /* "announcements" is too long for the phone headline size, so this headline scales to fit (flagged, 30 Nov) */
+    .nzx-years { gap: 8px 20px; }
+    .nzx-years a { display: inline-flex; align-items: center; min-height: 44px; }
+  }
+</style>
+<link rel="stylesheet" href="https://use.typekit.net/wgn1jio.css">
+</head>
+<body data-root="">
+<main class="page">
+
+  <!-- 1. Headline -->
+  <section class="cd-hero grid-7 pad-md">
+    <div class="copy">
+      <h1 class="two-tone"><span class="bright">NZX announcements</span><span class="dark">As they happen</span></h1>
+      <p class="lede">Everything we’ve announced to the NZX since we listed in December 2020, from results and acquisitions to distributions, annual meetings and market updates. Latest first.</p>
+      <nav class="nzx-years" aria-label="Jump to a year"><a href="#y2026">2026</a> <a href="#y2025">2025</a> <a href="#y2024">2024</a> <a href="#y2023">2023</a> <a href="#y2022">2022</a> <a href="#y2021">2021</a> <a href="#y2020">2020</a></nav>
+    </div>
+  </section>
+
+  <!-- 2. One section per year, newest first -->
+  <section class="cd-group" id="y2026">
+    <div class="cd-split">
+      <h2>2026</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/483425/attachment/481109/483425-481109.pdf" target="_blank" rel="noopener">Sale of Hawke’s Bay Orchards Settled</a><small>10 November 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/482967/attachment/480586/482967-480586.pdf" target="_blank" rel="noopener">Sale of Hawke’s Bay Orchards Unconditional</a><small>3 November 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/481489/attachment/478912/481489-478912.pdf" target="_blank" rel="noopener">Sale of Hawke’s Bay Orchards</a><small>9 October 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/478629/attachment/475513/478629-475513.pdf" target="_blank" rel="noopener">Distribution Notice</a><small>27 August 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/476700/attachment/473155/476700-473155.pdf" target="_blank" rel="noopener">Settlement of SI Orchard Property</a><small>27 July 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/476537/attachment/472968/476537-472968.pdf" target="_blank" rel="noopener">Further Market Update</a><small>22 July 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/475882/attachment/472281/475882-472281.pdf" target="_blank" rel="noopener">Market Update</a><small>9 July 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/473103/attachment/469058/473103-469058.pdf" target="_blank" rel="noopener">Q1 Dividend Announcement</a><small>21 May 2026</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/473103/attachment/469059/473103-469059.pdf" target="_blank" rel="noopener">Distribution Notice</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/472979/attachment/468827/472979-468827.pdf" target="_blank" rel="noopener">Annual Meeting Results</a><small>20 May 2026</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/472909/attachment/468739/472909-468739.pdf" target="_blank" rel="noopener">Chair Address</a><a href="https://api.nzx.com/public/announcement/472909/attachment/468740/472909-468740.pdf" target="_blank" rel="noopener">Presentation</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/471680/attachment/467342/471680-467342.pdf" target="_blank" rel="noopener">Climate Related Disclosure Report</a><small>29 April 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/470905/attachment/466490/470905-466490.pdf" target="_blank" rel="noopener">Director Resignation</a><small>15 April 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/470589/attachment/466118/470589-466118.pdf" target="_blank" rel="noopener">Director Nominations</a><small>8 April 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/468308/attachment/463443/468308-463443.pdf" target="_blank" rel="noopener">FY25 Annual Report</a><small>27 February 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/468308/attachment/463451/468308-463451.pdf" target="_blank" rel="noopener">FY25 Result Delivers AFFO and Dividend Growth</a><small>27 February 2026</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/466782/attachment/461405/466782-461405.pdf" target="_blank" rel="noopener">Capital Review Announcement</a><small>2 February 2026</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/466782/attachment/461406/466782-461406.pdf" target="_blank" rel="noopener">KPMG Capital Review Report</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group" id="y2025">
+    <div class="cd-split">
+      <h2>2025</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/464870/attachment/459315/464870-459315.pdf" target="_blank" rel="noopener">Capital Review Update</a><small>18 December 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/460929/attachment/454576/460929-454576.pdf" target="_blank" rel="noopener">Investor Day Presentation</a><small>17 October 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/460567/attachment/454270/460567-454270.pdf" target="_blank" rel="noopener">Change of Auditor</a><small>14 October 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/459813/attachment/453379/459813-453379.pdf" target="_blank" rel="noopener">Capital Review - Submission Invitation</a><small>30 September 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/458185/attachment/451393/458185-451393.pdf" target="_blank" rel="noopener">Capital Review Update</a><small>5 September 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/457271/attachment/450170/457271-450170.pdf" target="_blank" rel="noopener">HY25 Interim Results Announcement</a><small>21 August 2025</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/457276/attachment/450202/457276-450202.pdf" target="_blank" rel="noopener">Interim Results Presentation</a><a href="https://api.nzx.com/public/announcement/457271/attachment/450172/457271-450172.pdf" target="_blank" rel="noopener">Financial Statements</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/456162/attachment/448764/456162-448764.pdf" target="_blank" rel="noopener">Capital Review</a><small>5 August 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/452992/attachment/445136/452992-445136.pdf" target="_blank" rel="noopener">Extension of Warrants Expiry Date</a><small>9 May 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="/s/NZL-AM-Shareholder-Meeting-Results_2025-39rz.pdf" target="_blank" rel="noopener">Annual Meeting Results</a><small>21 May 2025</small></span><span class="links"><a href="/s/2025-Annual-Meeting-Chair-Address.pdf" target="_blank" rel="noopener">Chair Address</a><a href="/s/ASM-Presentation.pdf" target="_blank" rel="noopener">Presentation</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="/s/NZL-CRD-Climate-Statement-2024-2ahr.pdf" target="_blank" rel="noopener">2024 Climate-Related Disclosures Report</a><small>29 April 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="/s/NZL-FY24-Annual-Report-pa4d.pdf" target="_blank" rel="noopener">FY24 Annual Report</a><small>28 March 2025</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/447590/attachment/438681/447590-438681.pdf" target="_blank" rel="noopener">FY24 Result Delivers Growth and Diversification</a><small>28 February 2025</small></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group" id="y2024">
+    <div class="cd-split">
+      <h2>2024</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/441622/attachment/431559/441622-431559.pdf" target="_blank" rel="noopener">Apple Land Acquisition</a><small>8 November 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/437146/attachment/426120/437146-426120.pdf" target="_blank" rel="noopener">HY24 Interim Results Announcement</a><small>29 August 2024</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/437146/attachment/426126/437146-426126.pdf" target="_blank" rel="noopener">Interim Results Presentation</a><a href="https://api.nzx.com/public/announcement/437146/attachment/426125/437146-426125.pdf" target="_blank" rel="noopener">Financial Statements</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/431749/attachment/419377/431749-419377.pdf" target="_blank" rel="noopener">NZL On-Market Share Buy-Back Programme</a><small>25 May 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/431723/attachment/419363/431723-419363.pdf" target="_blank" rel="noopener">Annual Meeting Results</a><small>24 May 2024</small></span><span class="links"><a href="https://api.nzx.com/public/announcement/431672/attachment/419243/431672-419243.pdf" target="_blank" rel="noopener">Chair Address</a><a href="https://api.nzx.com/public/announcement/431672/attachment/419244/431672-419244.pdf" target="_blank" rel="noopener">Presentation</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/431302/attachment/418729/431302-418729.pdf" target="_blank" rel="noopener">Settlement of Apple Orchard Land Acquisition</a><small>20 May 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/430213/attachment/417473/430213-417473.pdf" target="_blank" rel="noopener">2023 Climate-Related Disclosures Report</a><small>29 March 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/428697/415736.pdf" target="_blank" rel="noopener">FY23 Annual Report</a><small>27 March 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/427059/413861.pdf" target="_blank" rel="noopener">FY23 Results Announcement</a><small>29 February 2024</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/427059/413862.pdf" target="_blank" rel="noopener">Annual Results Presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/427059/413879.pdf" target="_blank" rel="noopener">Financial Statements</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/426510/412967.pdf" target="_blank" rel="noopener">Apple and Forestry Land Acquisitions</a><small>20 February 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/425956/412297.pdf" target="_blank" rel="noopener">Roc Partners Transaction Settlement</a><small>9 February 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://api.nzx.com/public/announcement/424988/attachment/411171/424988-411171.pdf" target="_blank" rel="noopener">Waiver from NZX Listing Rule 5.2.1</a><small>19 January 2024</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/424985/411164.pdf" target="_blank" rel="noopener">Sale of 25% Interest in Portfolio</a><small>19 January 2024</small></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group" id="y2023">
+    <div class="cd-split">
+      <h2>2023</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/420363/405603.pdf" target="_blank" rel="noopener">Market Update</a><small>24 October 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/418572/403383.pdf" target="_blank" rel="noopener">NZX Webinar Presentation</a><small>20 September 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/418398/403179.pdf" target="_blank" rel="noopener">Suspension of Full Year Dividend</a><small>18 September 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/418180/402927.pdf" target="_blank" rel="noopener">NZL Presentation to New Zealand Shareholders Association</a><small>14 September 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/417032/401366.pdf" target="_blank" rel="noopener">Interim Results Presentation</a><small>25 August 2023</small></span><span class="links"><a href="/s/Final-HY23-Results-Announcement-250823.pdf" target="_blank" rel="noopener">Market Release</a><a href="/s/Final-Half-Year-Results-Presentation-250823-FINAL-fbcw.pdf" target="_blank" rel="noopener">Interim</a><a href="/s/NZ-Rural-Land-Co-FY-June-2023-Financial-Statements-23082023-003-Signed-Final.pdf" target="_blank" rel="noopener">Financial Statements</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/413605/397083.pdf" target="_blank" rel="noopener">Results of Annual Meeting</a><small>23 June 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/412688/396070.pdf" target="_blank" rel="noopener">Notice of Annual Meeting</a><small>7 June 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/412123/395295.pdf" target="_blank" rel="noopener">Guidance Upgrade, Dividend Suspension and Buyback Programme</a><small>26 May 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/410557/393335.pdf" target="_blank" rel="noopener">Supplementary Forest Acquisition</a><small>28 April 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/410478/393206.pdf" target="_blank" rel="noopener">Director Nominations</a><small>27 April 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/409959/392642.pdf" target="_blank" rel="noopener">Settlement of Forestry Estate Acquisition</a><small>17 April 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/409328/391876.pdf" target="_blank" rel="noopener">Annual Report</a><small>31 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="/s/Capital-Change-Notice-Performance-Fee-Issuance.pdf" target="_blank" rel="noopener">Capital Change Notice (Performance Fee Issuance for FY22 - Period Ending 31 December 2022</a><small>29 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/408566/390937.pdf" target="_blank" rel="noopener">European Roadshow Presentation</a><small>20 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/408495/390860.pdf" target="_blank" rel="noopener">Completion of Retail Offer</a><small>17 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/408333/390688.pdf" target="_blank" rel="noopener">Warrant Terms, Valuation Methodology and Assumptions</a><small>15 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407722/389983.pdf" target="_blank" rel="noopener">NZL Successfully Completes Institutional Entitlement Offer</a><small>3 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407627/389882.pdf" target="_blank" rel="noopener">Frankfurt Dual Listing</a><small>2 March 2023</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407533/389756.pdf" target="_blank" rel="noopener">Equity Raise Presentation</a><small>1 March 2023</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407533/389757.pdf" target="_blank" rel="noopener">Offer Document</a><a href="/s/NZL-Terms-of-Issue-of-Warrants-1-March-2023-FINAL.pdf" target="_blank" rel="noopener">Terms of Issue of Warrants</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407532/389751.pdf" target="_blank" rel="noopener">Investor Presentation</a><small>1 March 2023</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407532/389759.pdf" target="_blank" rel="noopener">Results Announcement</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/407532/389762.pdf" target="_blank" rel="noopener">Audited Financial Statements</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/405618/387312.pdf" target="_blank" rel="noopener">Financial Year Ending 31 December 2022 Update</a><small>20 January 2023</small></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group" id="y2022">
+    <div class="cd-split">
+      <h2>2022</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="/s/NZL-ASM-Meeting-Results-8-December-2022.pdf" target="_blank" rel="noopener">Results of Annual Meeting</a><small>8 December 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/403010/384302.pdf" target="_blank" rel="noopener">Notice of Meeting</a><small>25 November 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/400947/381650.pdf" target="_blank" rel="noopener">Forestry Estate Acquisition</a><small>21 October 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/399052/379302.pdf" target="_blank" rel="noopener">2022 Annual Report</a><small>19 September 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/398145/378300.pdf" target="_blank" rel="noopener">Issue of Performance Fee Shares</a><small>2 September 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/397670/377608.pdf" target="_blank" rel="noopener">FY22 Audited Financial Statements</a><small>26 August 2022</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/397670/377607.pdf" target="_blank" rel="noopener">Commentary</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/397699/377679.pdf" target="_blank" rel="noopener">Investor Presentation</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/396619/376119.pdf" target="_blank" rel="noopener">Rights Issue Shortfall Placement Update</a><small>9 August 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/394657/373889.pdf" target="_blank" rel="noopener">Settlement of Greenhill Acquisition</a><small>30 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/394456/373627.pdf" target="_blank" rel="noopener">Completion of Retail Bookbuild</a><small>29 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/394374/373523.pdf" target="_blank" rel="noopener">Completion of Retail Offer</a><small>28 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393832/372891.pdf" target="_blank" rel="noopener">Settlement of Argyle Downs Acquisition</a><small>15 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393637/372670.pdf" target="_blank" rel="noopener">Opening of Retail Offer</a><small>13 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393522/372586.pdf" target="_blank" rel="noopener">Successfully Completes Institutional Offer</a><small>10 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393381/372372.pdf" target="_blank" rel="noopener">Cleansing Notice</a><small>8 June 2022</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393381/372373.pdf" target="_blank" rel="noopener">Corporate Action Notice</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393381/372384.pdf" target="_blank" rel="noopener">Launch Announcement</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393381/372385.pdf" target="_blank" rel="noopener">Investor Presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393381/372388.pdf" target="_blank" rel="noopener">Offer Document</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/393166/372130.pdf" target="_blank" rel="noopener">Market Update</a><small>2 June 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/392355/370918.pdf" target="_blank" rel="noopener">Market Update</a><small>19 May 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/389057/366925.pdf" target="_blank" rel="noopener">Allotment of Shares under the DRP</a><small>18 May 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/389053/366918.pdf" target="_blank" rel="noopener">Dividend Reinvestment Plan Strike Price</a><small>17 May 2022</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/387676/365085.pdf" target="_blank" rel="noopener">Interim Financial Statements</a><small>22 February 2022</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/387676/365086.pdf" target="_blank" rel="noopener">Commentary</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/387676/365088.pdf" target="_blank" rel="noopener">Investor Presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/387677/365093.pdf" target="_blank" rel="noopener">Distribution Notice</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/387676/365090.pdf" target="_blank" rel="noopener">Results Announcement</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/386957/364184.pdf" target="_blank" rel="noopener">Dividend Reinvestment Plan - Announcement</a><small>8 February 2022</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/386957/364185.pdf" target="_blank" rel="noopener">Dividend Reinvestment Plan - Offer Document</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/386957/364187.pdf" target="_blank" rel="noopener">Dividend Reinvestment Plan - Participation Notice</a></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group" id="y2021">
+    <div class="cd-split">
+      <h2>2021</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/384767/361724.pdf" target="_blank" rel="noopener">2021 Chair Address</a><small>5 December 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/384767/361723.pdf" target="_blank" rel="noopener">2021 ASM Presentation</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/384774/361738.pdf" target="_blank" rel="noopener">2021 ASM Results</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/383290/359882.pdf" target="_blank" rel="noopener">Investor Update Presentation</a><small>22 November 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/382941/359366.pdf" target="_blank" rel="noopener">Annual Shareholder Meeting 2021 - Notice of Meeting</a><small>16 November 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/382941/359367.pdf" target="_blank" rel="noopener">Annual Shareholder Meeting 2021 - Proxy Form</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/382597/358974.pdf" target="_blank" rel="noopener">Settlement of Large Scale Dairy Asset Portfolio</a><small>10 November 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/381498/357628.pdf" target="_blank" rel="noopener">Agreement to acquire large scale dairy asset portfolio</a><small>22 October 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/381059/357063.pdf" target="_blank" rel="noopener">Director Nominations</a><small>15 October 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/380167/356041.pdf" target="_blank" rel="noopener">Annual Report for period ending 30 June 2021</a><small>30 September 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/379712/355447.pdf" target="_blank" rel="noopener">Rights Issue Shortfall Placement</a><small>23 September 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/379712/355448.pdf" target="_blank" rel="noopener">Capital Change Notice</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/378211/353577.pdf" target="_blank" rel="noopener">FY21 Audited Financial Statements</a><small>30 August 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/378211/353578.pdf" target="_blank" rel="noopener">FY21- Full Year Commentary</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/378211/353579.pdf" target="_blank" rel="noopener">Investor Update Presentation</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/378003/353260.pdf" target="_blank" rel="noopener">Market Update</a><small>26 August 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/376561/351408.pdf" target="_blank" rel="noopener">Market Update</a><small>2 August 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/376417/351220.pdf" target="_blank" rel="noopener">Acquisition South Canterbury Dairy Farm</a><small>29 July 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/374643/349104.pdf" target="_blank" rel="noopener">Allotment of Rights Issue</a><small>28 June 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/374643/349105.pdf" target="_blank" rel="noopener">Capital Change Notice</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373707/348070.pdf" target="_blank" rel="noopener">Conference Call Details & Presentation</a><small>11 June 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373634/347973.pdf" target="_blank" rel="noopener">Post Settlement of Acquisitions & Rights Issue Presentation</a><small>9 June 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373251/347497.pdf" target="_blank" rel="noopener">Rights Issue Documents</a><small>2 June 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373159/347392.pdf" target="_blank" rel="noopener">Settlement of Acquisitions and Trading Halt</a><small>1 June 2021</small></span><span class="links"><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373229/347470.pdf" target="_blank" rel="noopener">Settlement of Southland Farm & Inclement Weather Update</a><a href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373243/347486.pdf" target="_blank" rel="noopener">Update on Contingent Obligations</a></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/373136/347347.pdf" target="_blank" rel="noopener">Acquisitions now unconditional</a><small>31 May 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/372733/346755.pdf" target="_blank" rel="noopener">Announces a $44.3 million Rights Offer Special Meeting Presentation Special Meeting Result</a><small>24 May 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/371872/345623.pdf" target="_blank" rel="noopener">Notice of Special Meeting</a><small>10 May 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/371410/345084.pdf" target="_blank" rel="noopener">Conditional Agreement to acquire Fourteen Large Scale Dairy Assets</a><small>30 April 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/369598/342943.pdf" target="_blank" rel="noopener">Successful Drop Test</a><small>23 March 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/369156/342405.pdf" target="_blank" rel="noopener">Acquisition Announcement</a><small>15 March 2021</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/368331/341413.pdf" target="_blank" rel="noopener">Interim Report to 31 December 2020</a><small>26 February 2021</small></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="cd-group" id="y2020">
+    <div class="cd-split">
+      <h2>2020</h2>
+      <div class="cd-copy">
+        <ul class="docs">
+          <li><div class="body"><span class="t"><a class="title" href="http://nzx-prod-s7fsd7f98s.s3-website-ap-southeast-2.amazonaws.com/attachments/NZL/365396/337859.pdf" target="_blank" rel="noopener">Commencement of quotation on the NZX Market</a><small>21 December 2020</small></span></div></li>
+          <li><div class="body"><span class="t"><a class="title" href="https://nzrlc.co.nz/s/20201216-NZRLC-Successful-IPO-Press-Release.pdf" target="_blank" rel="noopener">New Zealand Rural Land Company Limited (NZL) successfully closes IPO</a><small>16 December 2020</small></span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Signup band -->
+  <section class="op-signup">
+    <div class="inner">
+      <h3>From the boardroom to the paddock</h3>
+      <p>Our results, NZX announcements and news from our land, sent straight to your inbox.</p>
+      <form onsubmit="return false"><input type="email" placeholder="Your email address" aria-label="Email address"><button type="submit">Sign up</button></form>
+    </div>
+  </section>
+
+</main>
+<script src="assets/js/layout.js?v=31"></script>
+</body>
+</html>
