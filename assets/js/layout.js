@@ -36,7 +36,7 @@
     '<div><h4>Investors</h4><ul><li><a href="' + root + 'reports-and-presentations.html">Reports and presentations</a></li><li><a href="' + root + 'nzx-announcements.html">NZX announcements</a></li><li><a href="' + root + 'company-documents.html">Company documents</a></li></ul></div>' +
     '<div><h4>Contact</h4><ul><li>PO Box 177 Shortland Street</li><li>Auckland 1050, New Zealand</li><li><a href="tel:+6492172905">+64 9 217 2905</a></li><li><a href="mailto:info@nzrlc.co.nz">info@nzrlc.co.nz</a></li></ul></div>' +
     "</div>" +
-    '<div class="footer-legal"><span>&copy; 2026 New Zealand Rural Land Company Limited. NZX: NZL.</span><span><a href="#">Privacy policy</a> &nbsp;·&nbsp; <a href="#">Legal disclaimer</a></span></div>' +
+    '<div class="footer-legal"><span>&copy; 2026 New Zealand Rural Land Company Limited. NZX: NZL.</span><span><a href="' + root + 'privacy-policy.html">Privacy policy</a> &nbsp;·&nbsp; <a href="#">Legal disclaimer</a></span></div>' +
     "</footer>";
 
   var hSlot = document.getElementById("header-slot"), fSlot = document.getElementById("footer-slot");
