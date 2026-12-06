@@ -541,3 +541,28 @@ h1, .intro-split h2, .statement h2, .split-list h2, .cards-section > h2 { font-w
 /* Display size: 140/140, mobile 72/80 (Charis, 20 Nov). Used for the Contact headline. */
 :root { --display: 140px; --lh-display: 140px; }
 @media (max-width: 767px) { :root { --display: 72px; --lh-display: 80px; } }
+
+/* Phones: one column on every page (Charis, 7 Dec). Side-by-side layouts stack, in the order they appear on desktop.
+   !important because each page's own styles load after this file. Image groups (the tenant photo mosaic) and the article carousel on the homepage are not columns, so they stay. */
+@media (max-width: 767px) {
+  /* Grids */
+  .stats__grid, .steps__grid,
+  .lh-where, .lh-sectors .cols, .lh-props .props,
+  .tb, .tb-figs,
+  .su-figs, .su-lease, .c-row, .su-split, .experts,
+  .press .yr, .yr ul li, .media,
+  .t-direct .areas, .t-areas .areas,
+  .cd-split, .pp { grid-template-columns: minmax(0, 1fr) !important; row-gap: 30px !important; }
+  /* Flex rows */
+  .su-why, .su-intro, .tn-leases { flex-direction: column !important; align-items: stretch !important; gap: 30px !important; }
+  .su-why > *, .su-intro > *, .tn-leases > * { flex: none !important; width: 100% !important; max-width: none !important; }
+  /* Tenants: photos above the copy on every tenant, and a fixed photo height (the script only sizes them on desktop) */
+  .tb--flip .tb-gal { order: 0 !important; }
+  .tb-gal { height: 300px !important; }
+  .lh-figs .figs { grid-template-columns: minmax(0, 1fr) !important; row-gap: 30px !important; }
+  .lh-figs .figs > div + div { border-left: 0 !important; border-top: 1px solid rgba(255, 255, 255, .4); padding-top: 30px; } /* dividers run across once stacked */
+  .su-icons { grid-template-columns: minmax(0, 1fr) !important; row-gap: 40px !important; }
+  .tn-leases h2, .tn-leases h2 span { white-space: normal !important; } /* the headline wraps instead of running off the screen */
+  /* Cards over a photo sit under the photo, as on the homepage (Landholdings and Sustainability set wider cards) */
+  .feature__card { position: static !important; transform: none !important; width: auto !important; padding: 20px !important; }
+}
