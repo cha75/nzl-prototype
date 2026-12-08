@@ -559,6 +559,9 @@ h1, .intro-split h2, .statement h2, .split-list h2, .cards-section > h2 { font-w
   /* Tenants: photos above the copy on every tenant, and a fixed photo height (the script only sizes them on desktop) */
   .tb--flip .tb-gal { order: 0 !important; }
   .tb-gal { height: 300px !important; }
+  .ic-why, .ic-why .points, .ic-result .head, .ic-result .figs { grid-template-columns: minmax(0, 1fr) !important; row-gap: 30px !important; }
+  .ic-figs .figs, .ic-mini, .ic-faq .vids, .ic-vid { grid-template-columns: minmax(0, 1fr) !important; row-gap: 30px !important; }
+  .ic-figs .figs > div + div { border-left: 0 !important; border-top: 1px solid rgba(255, 255, 255, .4); padding-top: 30px; }
   .lh-figs .figs { grid-template-columns: minmax(0, 1fr) !important; row-gap: 30px !important; }
   .lh-figs .figs > div + div { border-left: 0 !important; border-top: 1px solid rgba(255, 255, 255, .4); padding-top: 30px; } /* dividers run across once stacked */
   .su-icons { grid-template-columns: minmax(0, 1fr) !important; row-gap: 40px !important; }
