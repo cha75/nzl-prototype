@@ -44,7 +44,7 @@
   .src { color: var(--smoke); }
 
   /* 5. Signup band: same as the other pages */
-  .op-signup { margin: var(--space-lg) 0 0; min-height: 470px; display: flex; align-items: center; background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/signup-company-documents-aerial-pasture.jpg") center / cover no-repeat, var(--bottle); color: var(--white); } /* photo supplied by Charis, 30 Nov */
+  .op-signup { margin: var(--space-lg) 0 0; min-height: 470px; display: flex; align-items: center; background: linear-gradient(rgba(0, 26, 14, .45), rgba(0, 26, 14, .45)), url("assets/img/signup/NZL_newsletter_15.jpg") center / cover no-repeat, var(--bottle); color: var(--white); } /* photo supplied by Charis, 30 Nov */
   .cd-nsd + .op-signup { margin-top: 0; }
   body:has(.op-signup) .site-footer { margin-top: 0; }
   .op-signup .inner { width: 100%; padding: 60px var(--grid-margin); }
@@ -106,7 +106,7 @@
 
 
   /* 4b. Director videos: the eight FAQ videos from the live Learn more page, on the client's own Vimeo (Charis, 7 Dec: all of them on the Investor centre).
-     No play button on the thumbnail: the Vimeo player has its own play bar. Charis will design the thumbnail images (7 Dec); clicking one starts the video in place.
+     Thumbnails are Charis's own designs with a play button on each (9 Dec); clicking one starts the video in place.
      Squarespace: a section with a heading, a text block and eight Vimeo video blocks in a 3-column grid (one column on phones), each with its custom thumbnail set in Vimeo. */
   .ic-faq { margin: 0; padding: var(--space-md) var(--grid-margin); background: var(--tint-mint); } /* Tint Mint, full page width; text lines up with the page margin (Charis, 7 Dec) */
   .ic-faq .intro { max-width: 1000px; text-wrap: balance; } /* two even lines on desktop (Charis, 7 Dec) */ /* heading runs full width on one line; only the intro is held to a readable width (Charis, 7 Dec) */
@@ -125,6 +125,11 @@
   .ic-faq .thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--bottle-dark); }
   .ic-faq .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
   .ic-faq .vid:hover img { transform: scale(1.04); }
+  .ic-vid .feature { position: relative; }
+  .ic-vid .play { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; } /* play button on Charis's preview image (9 Dec); the video controls appear once it plays */
+  .ic-vid .play::after, .ic-faq .thumb::after { content: ""; position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; box-sizing: border-box; border-radius: 50%; background: rgba(255, 255, 255, .18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%23ffffff'/%3E%3C/svg%3E") center / 45px no-repeat; box-shadow: 0 4px 20px rgba(0, 0, 0, .15); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: transform .2s, background-color .2s; } /* glass play button; triangle 60% bigger, 28 to 45px (Charis, 9 Dec) */
+  .ic-vid .play:hover::after, .ic-faq .vid:hover .thumb::after { transform: scale(1.08); background-color: rgba(255, 255, 255, .28); }
+  .ic-faq .thumb:has(iframe)::after { content: none; }
   .ic-faq .thumb iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; } /* the video plays in place of the thumbnail */
   .ic-faq .ttl { display: block; margin-top: 30px; font-size: var(--h5); line-height: var(--lh-h5); font-weight: 700; }
   .ic-faq .ttl .k { display: block; color: var(--grass); }
@@ -227,7 +232,7 @@
       <h2 class="two-tone"><span class="dark">More people,</span><span class="bright">Same land</span></h2>
       <p class="intro">The world’s population is heading for 9.7 billion, and the land that feeds it isn’t growing. In under three minutes, see why that puts New Zealand rural land in demand.</p>
     </div>
-    <div class="feature"><video controls playsinline preload="none" poster="https://video.squarespace-cdn.com/content/v1/626f44a57884513d9346e3e5/6a434b41-52c7-47b8-aa1c-5bf9acd0291f/thumbnail" data-hls="https://video.squarespace-cdn.com/content/v1/626f44a57884513d9346e3e5/6a434b41-52c7-47b8-aa1c-5bf9acd0291f/playlist.m3u8" aria-label="Learn more about investing in New Zealand rural land"></video></div>
+    <div class="feature"><video playsinline preload="none" poster="assets/img/overview/overview-video-more-people-same-land.jpg?v=2" data-hls="https://video.squarespace-cdn.com/content/v1/626f44a57884513d9346e3e5/6a434b41-52c7-47b8-aa1c-5bf9acd0291f/playlist.m3u8" aria-label="Learn more about investing in New Zealand rural land"></video><button type="button" class="play" aria-label="Play video: More people, same land"></button></div>
   </section>
 
   <!-- 4b. Hear from our directors: Tint Mint, full width -->
@@ -237,14 +242,14 @@
       <p class="intro">Short answers to the questions investors ask us most, from the people who run NZ Rural Land Co. Most take about a minute.</p>
     </div>
     <ul class="vids">
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296123?autoplay=1" data-title="Our philosophy: What drives how we invest"><span class="thumb"><img src="https://i.vimeocdn.com/video/1667634506-bdd1ff457fe3ce4f14296ee65e024c1cd85998d1a2e64563aebc345d32b97007-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Our philosophy</span><span class="q">What drives how we invest</span></span><span class="txt">The thinking behind how we choose, buy and hold New Zealand rural land.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825704789?autoplay=1" data-title="Who should invest: Is it right for you?"><span class="thumb"><img src="https://i.vimeocdn.com/video/1668237381-d01cc4870998240dd15d72bea29f592f880de318bc339113983e201e531d6bba-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Who should invest</span><span class="q">Is it right for you?</span></span><span class="txt">The kind of investor rural land suits, and what to think about first.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296048?autoplay=1" data-title="Making money: How the shares earn a return"><span class="thumb"><img src="https://i.vimeocdn.com/video/1668206837-7adc12a1195a0f675dd8d3c71709376b949fa61e957e78fc7189be6fc10c0d41-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Making money</span><span class="q">How the shares earn a return</span></span><span class="txt">Where returns come from: rent from our tenants and the value of the land.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296114?autoplay=1" data-title="Predictable returns: Why the income is steady"><span class="thumb"><img src="https://i.vimeocdn.com/video/1667639697-81cd9d494346ce856ddf1c24ee46cf2c3bdda9e0fc8c78e1607bac3247420236-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Predictable returns</span><span class="q">Why the income is steady</span></span><span class="txt">How long leases make our rental income easier to forecast.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296188?autoplay=1" data-title="Good value: The case for New Zealand land"><span class="thumb"><img src="https://i.vimeocdn.com/video/1667634737-26c167fb4a15c2637e44cdc295b0bb70858a40d9423c6b162970d005416005c4-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Good value</span><span class="q">The case for New Zealand land</span></span><span class="txt">What makes New Zealand rural land good value for investors today.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296179?autoplay=1" data-title="Purely land: Why we only own the land"><span class="thumb"><img src="https://i.vimeocdn.com/video/1667636070-455bda8eeab4a9547398744b7da489af8f873df2a9d31f59ad01189aa9d293b5-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Purely land</span><span class="q">Why we only own the land</span></span><span class="txt">Why we own the land and lease it out, rather than farming it ourselves.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825295545?autoplay=1" data-title="Protecting the land: How we look after it"><span class="thumb"><img src="https://i.vimeocdn.com/video/1667653657-489b01c4640d54ac5d5ecd24b41186760a3f9bba283ee40120aac567cd86ba56-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Protecting the land</span><span class="q">How we look after it</span></span><span class="txt">How we protect the soil, water and long-term value of the land we own.</span></button></li>
-      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296080?autoplay=1" data-title="Low carbon: Food with a lower footprint"><span class="thumb"><img src="https://i.vimeocdn.com/video/1667634773-42deddf14942a36d4e8c530f18425e2ea7fce4222a1b0112f99006483d7dbdb9-d_640" alt="" loading="lazy"></span><span class="ttl"><span class="k">Low carbon</span><span class="q">Food with a lower footprint</span></span><span class="txt">Why New Zealand farming produces food with a low carbon footprint.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296123?autoplay=1" data-title="Our philosophy: What drives how we invest"><span class="thumb"><img src="assets/img/overview/overview-director-video-1-philosophy.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Our philosophy</span><span class="q">What drives how we invest</span></span><span class="txt">The thinking behind how we choose, buy and hold New Zealand rural land.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825704789?autoplay=1" data-title="Who should invest: Is it right for you?"><span class="thumb"><img src="assets/img/overview/overview-director-video-2-who-should-invest.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Who should invest</span><span class="q">Is it right for you?</span></span><span class="txt">The kind of investor rural land suits, and what to think about first.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296048?autoplay=1" data-title="Making money: How the shares earn a return"><span class="thumb"><img src="assets/img/overview/overview-director-video-3-making-money.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Making money</span><span class="q">How the shares earn a return</span></span><span class="txt">Where returns come from: rent from our tenants and the value of the land.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296114?autoplay=1" data-title="Predictable returns: Why the income is steady"><span class="thumb"><img src="assets/img/overview/overview-director-video-4-predictable-returns.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Predictable returns</span><span class="q">Why the income is steady</span></span><span class="txt">How long leases make our rental income easier to forecast.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296188?autoplay=1" data-title="Good value: The case for New Zealand land"><span class="thumb"><img src="assets/img/overview/overview-director-video-5-good-value.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Good value</span><span class="q">The case for New Zealand land</span></span><span class="txt">What makes New Zealand rural land good value for investors today.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296179?autoplay=1" data-title="Purely land: Why we only own the land"><span class="thumb"><img src="assets/img/overview/overview-director-video-6-purely-land.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Purely land</span><span class="q">Why we only own the land</span></span><span class="txt">Why we own the land and lease it out, rather than farming it ourselves.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825295545?autoplay=1" data-title="Protecting the land: How we look after it"><span class="thumb"><img src="assets/img/overview/overview-director-video-7-protecting-the-land.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Protecting the land</span><span class="q">How we look after it</span></span><span class="txt">How we protect the soil, water and long-term value of the land we own.</span></button></li>
+      <li><button type="button" class="vid" data-video="https://player.vimeo.com/video/825296080?autoplay=1" data-title="Low carbon: Food with a lower footprint"><span class="thumb"><img src="assets/img/overview/overview-director-video-8-low-carbon.jpg?v=2" alt="" loading="lazy"></span><span class="ttl"><span class="k">Low carbon</span><span class="q">Food with a lower footprint</span></span><span class="txt">Why New Zealand farming produces food with a low carbon footprint.</span></button></li>
     </ul>
   </section>
 
@@ -337,8 +342,8 @@
   <!-- 9. Signup band -->
   <section class="op-signup">
     <div class="inner">
-      <h3>From the boardroom to the paddock</h3>
-      <p>Our results, NZX announcements and news from our land, sent straight to your inbox.</p>
+      <h3>Thinking about investing?</h3>
+      <p>Get our results, news from our land and market recaps while you decide.</p>
       <form onsubmit="return false"><input type="email" placeholder="Your email address" aria-label="Email address"><button type="submit">Sign up</button></form>
     </div>
   </section>
@@ -356,11 +361,13 @@
 </script>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
 <script>
-  /* Prototype only: the Learn more video is a Squarespace stream (HLS). Safari plays it directly; other browsers use hls.js */
+  /* Prototype only: the Learn more video is a Squarespace stream (HLS). hls.js plays it where supported; Safari on iPhone plays it directly */
   (function () {
     var v = document.querySelector(".ic-vid video"), src = v.dataset.hls;
-    if (v.canPlayType("application/vnd.apple.mpegurl")) { v.src = src; }
-    else if (window.Hls && Hls.isSupported()) { var h = new Hls(); h.loadSource(src); h.attachMedia(v); }
+    var pb = document.querySelector(".ic-vid .play");
+    pb.addEventListener("click", function () { v.controls = true; v.play(); pb.remove(); });
+    if (window.Hls && Hls.isSupported()) { var h = new Hls(); h.loadSource(src); h.attachMedia(v); } /* hls.js first: some Chrome builds claim HLS but can't play it */
+    else if (v.canPlayType("application/vnd.apple.mpegurl")) { v.src = src; }
   })();
 </script>
 <script>
